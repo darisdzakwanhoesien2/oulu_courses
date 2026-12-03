@@ -67,10 +67,37 @@ def _render_notebook_outputs(outputs: list[dict]) -> None:
             st.error(f"{ename}: {evalue}")
 
 
+LFS_PREFIX = "version https://git-lfs.github.com/spec/v1"
+
+
+def _is_lfs_pointer(path: Path) -> bool:
+    """Return True if the file is an un-fetched Git LFS pointer."""
+    try:
+        head = path.read_bytes()[:128].decode("utf-8", errors="ignore")
+        return head.startswith(LFS_PREFIX)
+    except OSError:
+        return False
+
+
 def render_notebook(path: Path) -> None:
     """Render a .ipynb notebook natively without nbformat/nbconvert."""
-    with path.open("r", encoding="utf-8") as f:
-        nb = json.load(f)
+    if path.suffix.lower() != ".ipynb":
+        render_code(path)
+        return
+
+    if _is_lfs_pointer(path):
+        st.warning(
+            f"`{path.name}` is stored in Git LFS and could not be loaded "
+            "(the repository's GitHub LFS quota is currently exceeded)."
+        )
+        return
+
+    try:
+        with path.open("r", encoding="utf-8") as f:
+            nb = json.load(f)
+    except json.JSONDecodeError as exc:
+        st.error(f"Could not parse `{path.name}` as a Jupyter notebook: {exc}")
+        return
 
     cells = nb.get("cells", [])
     if not cells:

@@ -94,7 +94,7 @@
       "id": "tdm_ex7",
       "title": "Towards Data Mining – Exercise 7",
       "course": "Towards Data Mining 2025",
-      "type": "notebook",
+      "type": "code",
       "path": "Towards Data Mining 2025/Exercise 7 materials-20250925/script_NN_E7.R",
       "tags": [
         "neural networks",
