@@ -22,9 +22,9 @@
       "title": "Affective Computing – Exercise 2",
       "course": "Affective Computing 2025",
       "type": "notebook",
-      "path": "Affective Computing 2025/exercise 2/exercise2_darisdzakwan_hoesien_2406778.ipynb",
-      "tags": [],
-      "description": "",
+      "path": "Affective Computing 2025/exercise_2/exercise2_darisdzakwan_hoesien_2406778.ipynb",
+      "tags": ["speech", "emotion", "mfcc", "svm"],
+      "description": "Speech emotion recognition using prosodic correlates (STE, pitch/F0, rhythm) and MFCC features with SVM classification.",
       "outputs": [
         "figures",
         "tables"
@@ -88,7 +88,7 @@
       "type": "notebook",
       "path": "datamining/progress_final_read_again.ipynb",
       "tags": [],
-      "description": ""
+      "description": "Jupyter notebook 'Progress Final Read Again' in Data Mining Project (datamining)."
     },
     {
       "id": "tdm_ex7",
@@ -273,7 +273,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Affective Computing 2025 (gemini_api_output.csv)."
+      "description": "CSV dataset with 157 rows and 1 columns (start_time;end_time;category;description;confidence;ID;filename)."
     },
     {
       "id": "affective_computing_2025_0498_csv",
@@ -285,7 +285,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Affective Computing 2025 (0498.csv)."
+      "description": "CSV dataset with 15 rows and 5 columns (﻿category, description, start_time, end_time, confidence)."
     },
     {
       "id": "affective_computing_2025_s3_merge_txt_to_csv_py",
@@ -297,7 +297,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Affective Computing 2025 (S3_merge_txt_to_csv.py)."
+      "description": "Merge per-video TXT annotations into one CSV for Kaggle submission."
     },
     {
       "id": "affective_computing_2025_output_csv",
@@ -309,7 +309,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Affective Computing 2025 (output.csv)."
+      "description": "CSV dataset with 203 rows and 5 columns (ID, video_id, class, start_time, end_time)."
     },
     {
       "id": "affective_computing_2025_readme_md",
@@ -321,7 +321,7 @@
         "markdown",
         "md"
       ],
-      "description": "Markdown from Affective Computing 2025 (README.md)."
+      "description": "This exercise focuses on building a facial expression recognition system. The system includes face preprocessing, feature extraction, and classification. The tasks involve preprocessing facial expression images, extracting features from images or videos, and c..."
     },
     {
       "id": "affective_computing_2025_exercise1_darisdzakwan_hoesien_2406778_ipynb",
@@ -333,7 +333,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Affective Computing 2025 (exercise1_darisdzakwan_hoesien_2406778.ipynb)."
+      "description": "This exercise focuses on building a facial expression recognition system. The system includes face preprocessing, feature extraction, and classification. The tasks involve preprocessing facial expression images, extracting features from images or videos, and c..."
     },
     {
       "id": "affective_computing_2025_exercise2_darisdzakwan_hoesien_2406778_ipynb",
@@ -345,7 +345,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Affective Computing 2025 (exercise2_darisdzakwan_hoesien_2406778.ipynb)."
+      "description": "This exercise focuses on extracting prosodic correlates (suprasegmental speech parameters) and cepstral features from speech recordings to build an emotion recognition system distinguishing happy versus sad emotional speech."
     },
     {
       "id": "affective_computing_2025_exercise3_darisdzakwan_hoesien_2406778_ipynb",
@@ -357,7 +357,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Affective Computing 2025 (exercise3_darisdzakwan_hoesien_2406778.ipynb)."
+      "description": "Jupyter notebook 'Exercise3 Darisdzakwan Hoesien 2406778' in Affective Computing 2025 (Affective Computing 2025)."
     },
     {
       "id": "affective_computing_2025_exercise_2_readme_md",
@@ -369,7 +369,7 @@
         "markdown",
         "md"
       ],
-      "description": "Markdown from Affective Computing 2025 (README.md)."
+      "description": "The objective of this exercise is to build a facial expression recognition system. This system involves face preprocessing, feature extraction, and classification. Key components include: - **Face Preprocessing**: Extracting the region of interest (facial imag..."
     },
     {
       "id": "affective_computing_2025_example_img_jpg",
@@ -381,7 +381,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Affective Computing 2025 (example_img.jpg)."
+      "description": "892×671px JPG visual ('Example Img') in Affective Computing 2025 / exercise 2."
     },
     {
       "id": "affective_computing_2025_exercise_2_exercise2_darisdzakwan_hoesien_2406778_ipynb",
@@ -393,7 +393,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Affective Computing 2025 (exercise2_darisdzakwan_hoesien_2406778.ipynb)."
+      "description": "This exercise focuses on extracting prosodic correlates (suprasegmental speech parameters) and cepstral features from speech recordings to build an emotion recognition system distinguishing happy versus sad emotional speech."
     },
     {
       "id": "affective_computing_2025_exercise2_original_ipynb",
@@ -405,7 +405,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Affective Computing 2025 (exercise2_original.ipynb)."
+      "description": "Jupyter notebook 'Exercise2 Original' in Affective Computing 2025 (exercise 2)."
     },
     {
       "id": "affective_computing_2025_face_lib_py",
@@ -417,7 +417,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Affective Computing 2025 (face_lib.py)."
+      "description": "Python script defining shape2points, crop_face (face_lib.py)."
     },
     {
       "id": "affective_computing_2025_mean_csv",
@@ -429,7 +429,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Affective Computing 2025 (mean.csv)."
+      "description": "CSV dataset with 67 rows and 2 columns (0.0792396913815, 0.339223741112)."
     },
     {
       "id": "artificial_intelligent_autograder_py",
@@ -441,7 +441,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (autograder.py)."
+      "description": "Python script defining readCommand, confirmGenerate, setModuleName, loadModuleFile, readFile... (autograder.py)."
     },
     {
       "id": "artificial_intelligent_eightpuzzle_py",
@@ -453,7 +453,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (eightpuzzle.py)."
+      "description": "Python script defining EightPuzzleState, EightPuzzleSearchProblem, loadEightPuzzle, createRandomEightPuzzle (eightpuzzle.py)."
     },
     {
       "id": "artificial_intelligent_game_py",
@@ -465,7 +465,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (game.py)."
+      "description": "Python script defining Agent, Directions, Configuration, AgentState, Grid... (game.py)."
     },
     {
       "id": "artificial_intelligent_ghostagents_py",
@@ -477,7 +477,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (ghostAgents.py)."
+      "description": "Python script defining GhostAgent, RandomGhost, DirectionalGhost (ghostAgents.py)."
     },
     {
       "id": "artificial_intelligent_grading_py",
@@ -489,7 +489,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (grading.py)."
+      "description": "Common code for autograders"
     },
     {
       "id": "artificial_intelligent_graphicsdisplay_py",
@@ -501,7 +501,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (graphicsDisplay.py)."
+      "description": "Python script defining InfoPane, PacmanGraphics, FirstPersonPacmanGraphics, add, saveFrame (graphicsDisplay.py)."
     },
     {
       "id": "artificial_intelligent_graphicsutils_py",
@@ -513,7 +513,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (graphicsUtils.py)."
+      "description": "Python script defining formatColor, colorToVector, sleep, begin_graphics, _leftclick... (graphicsUtils.py)."
     },
     {
       "id": "artificial_intelligent_keyboardagents_py",
@@ -525,7 +525,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (keyboardAgents.py)."
+      "description": "Python script defining KeyboardAgent, KeyboardAgent2 (keyboardAgents.py)."
     },
     {
       "id": "artificial_intelligent_layout_py",
@@ -537,7 +537,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (layout.py)."
+      "description": "Python script defining Layout, getLayout, tryToLoad (layout.py)."
     },
     {
       "id": "artificial_intelligent_pacman_py",
@@ -549,7 +549,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (pacman.py)."
+      "description": "Pacman.py holds the logic for the classic pacman game along with the main"
     },
     {
       "id": "artificial_intelligent_pacmanagents_py",
@@ -561,7 +561,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (pacmanAgents.py)."
+      "description": "Python script defining LeftTurnAgent, GreedyAgent, scoreEvaluation (pacmanAgents.py)."
     },
     {
       "id": "artificial_intelligent_projectparams_py",
@@ -573,7 +573,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (projectParams.py)."
+      "description": "projectParams.py ---------------- Licensing Information:  You are free to use or extend these projects for educational purposes provided that (1) you do not distribute or publish solutions, (2) you retain this notice, and (3) you provide cl..."
     },
     {
       "id": "artificial_intelligent_search_py",
@@ -585,7 +585,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (search.py)."
+      "description": "In search.py, you will implement generic search algorithms which are called by"
     },
     {
       "id": "artificial_intelligent_searchagents_py",
@@ -597,7 +597,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (searchAgents.py)."
+      "description": "This file contains all of the agents that can be selected to control Pacman.  To"
     },
     {
       "id": "artificial_intelligent_searchtestclasses_py",
@@ -609,7 +609,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (searchTestClasses.py)."
+      "description": "Python script defining wrap_solution, followAction, followPath, checkSolution, GraphSearch... (searchTestClasses.py)."
     },
     {
       "id": "artificial_intelligent_submission_autograder_py",
@@ -621,7 +621,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (submission_autograder.py)."
+      "description": "-*- coding: utf-8 -*-"
     },
     {
       "id": "artificial_intelligent_testclasses_py",
@@ -633,7 +633,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (testClasses.py)."
+      "description": "Python script defining Question, PassAllTestsQuestion, ExtraCreditPassAllTestsQuestion, HackedPartialCreditQuestion, Q6PartialCreditQuestion... (testClasses.py)."
     },
     {
       "id": "artificial_intelligent_testparser_py",
@@ -645,7 +645,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (testParser.py)."
+      "description": "Python script defining TestParser, emitTestDict (testParser.py)."
     },
     {
       "id": "artificial_intelligent_textdisplay_py",
@@ -657,7 +657,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (textDisplay.py)."
+      "description": "Python script defining NullGraphics, PacmanGraphics (textDisplay.py)."
     },
     {
       "id": "artificial_intelligent_util_py",
@@ -669,7 +669,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (util.py)."
+      "description": "Python script defining FixedRandom, Stack, Queue, PriorityQueue, PriorityQueueWithFunction... (util.py)."
     },
     {
       "id": "artificial_intelligent_readme_md",
@@ -681,7 +681,7 @@
         "markdown",
         "md"
       ],
-      "description": "Markdown from Artificial Intelligence (README.md)."
+      "description": "Markdown documentation in AI_P1_2406778_DarisDzakwanHoesien (README.md)."
     },
     {
       "id": "artificial_intelligent_answers_py",
@@ -693,7 +693,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (answers.py)."
+      "description": "Python script defining q2 (answers.py)."
     },
     {
       "id": "artificial_intelligent_ai_project_ai_p2_2406778_darisdzakwanhoesien_ai_p2_2406778_darisdzakwanhoesien_autograder_py",
@@ -705,7 +705,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (autograder.py)."
+      "description": "Python script defining readCommand, confirmGenerate, setModuleName, loadModuleFile, readFile... (autograder.py)."
     },
     {
       "id": "artificial_intelligent_classificationagents_py",
@@ -717,7 +717,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (classificationAgents.py)."
+      "description": "Python script defining DummyOptions, ClassifierAgent, scoreEvaluation (classificationAgents.py)."
     },
     {
       "id": "artificial_intelligent_classificationmethod_py",
@@ -729,7 +729,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (classificationMethod.py)."
+      "description": "Python script defining ClassificationMethod (classificationMethod.py)."
     },
     {
       "id": "artificial_intelligent_classificationtestclasses_py",
@@ -741,7 +741,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (classificationTestClasses.py)."
+      "description": "Python script defining readDigitData, readSuicideData, readContestData, tinyDataSet, tinyDataSetPeceptronAndMira... (classificationTestClasses.py)."
     },
     {
       "id": "artificial_intelligent_dataclassifier_py",
@@ -753,7 +753,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (dataClassifier.py)."
+      "description": "Python script defining basicFeatureExtractorDigit, basicFeatureExtractorFace, enhancedFeatureExtractorDigit, basicFeatureExtractorPacman, enhancedFeatureExtractorPacman... (dataClassifier.py)."
     },
     {
       "id": "artificial_intelligent_ai_project_ai_p2_2406778_darisdzakwanhoesien_ai_p2_2406778_darisdzakwanhoesien_game_py",
@@ -765,7 +765,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (game.py)."
+      "description": "Python script defining Agent, Directions, Configuration, AgentState, Grid... (game.py)."
     },
     {
       "id": "artificial_intelligent_ai_project_ai_p2_2406778_darisdzakwanhoesien_ai_p2_2406778_darisdzakwanhoesien_ghostagents_py",
@@ -777,7 +777,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (ghostAgents.py)."
+      "description": "Python script defining GhostAgent, RandomGhost, DirectionalGhost (ghostAgents.py)."
     },
     {
       "id": "artificial_intelligent_ai_project_ai_p2_2406778_darisdzakwanhoesien_ai_p2_2406778_darisdzakwanhoesien_grading_py",
@@ -789,7 +789,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (grading.py)."
+      "description": "Common code for autograders"
     },
     {
       "id": "artificial_intelligent_ai_project_ai_p2_2406778_darisdzakwanhoesien_ai_p2_2406778_darisdzakwanhoesien_graphicsdisplay_py",
@@ -801,7 +801,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (graphicsDisplay.py)."
+      "description": "Python script defining InfoPane, PacmanGraphics, FirstPersonPacmanGraphics, add, saveFrame (graphicsDisplay.py)."
     },
     {
       "id": "artificial_intelligent_ai_project_ai_p2_2406778_darisdzakwanhoesien_ai_p2_2406778_darisdzakwanhoesien_graphicsutils_py",
@@ -813,7 +813,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (graphicsUtils.py)."
+      "description": "Python script defining formatColor, colorToVector, sleep, begin_graphics, _leftclick... (graphicsUtils.py)."
     },
     {
       "id": "artificial_intelligent_2002_08_07_img_1578_0_jpg",
@@ -825,7 +825,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (2002_08_07_img_1578.0.jpg)."
+      "description": "86×86px JPG visual ('2002 08 07 Img 1578.0') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_2002_09_05_img_12098_0_jpg",
@@ -837,7 +837,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (2002_09_05_img_12098.0.jpg)."
+      "description": "86×86px JPG visual ('2002 09 05 Img 12098.0') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_2002_09_26_img_513_1_jpg",
@@ -849,7 +849,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (2002_09_26_img_513.1.jpg)."
+      "description": "86×86px JPG visual ('2002 09 26 Img 513.1') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_2002_10_17_img_647_0_jpg",
@@ -861,7 +861,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (2002_10_17_img_647.0.jpg)."
+      "description": "86×86px JPG visual ('2002 10 17 Img 647.0') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_2002_10_30_img_478_0_jpg",
@@ -873,7 +873,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (2002_10_30_img_478.0.jpg)."
+      "description": "86×81px JPG visual ('2002 10 30 Img 478.0') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_2002_10_31_img_507_0_jpg",
@@ -885,7 +885,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (2002_10_31_img_507.0.jpg)."
+      "description": "86×86px JPG visual ('2002 10 31 Img 507.0') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_2003_02_13_img_642_0_jpg",
@@ -897,7 +897,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (2003_02_13_img_642.0.jpg)."
+      "description": "86×86px JPG visual ('2003 02 13 Img 642.0') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_2003_05_15_img_1197_0_jpg",
@@ -909,7 +909,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (2003_05_15_img_1197.0.jpg)."
+      "description": "86×86px JPG visual ('2003 05 15 Img 1197.0') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_2003_07_04_img_502_0_jpg",
@@ -921,7 +921,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (2003_07_04_img_502.0.jpg)."
+      "description": "86×86px JPG visual ('2003 07 04 Img 502.0') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_2003_07_12_img_589_0_jpg",
@@ -933,7 +933,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (2003_07_12_img_589.0.jpg)."
+      "description": "86×86px JPG visual ('2003 07 12 Img 589.0') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_i1_jpg",
@@ -945,7 +945,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (i1.jpg)."
+      "description": "61×55px JPG visual ('I1') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_i2_jpg",
@@ -957,7 +957,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (i2.jpg)."
+      "description": "63×65px JPG visual ('I2') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_i3_jpg",
@@ -969,7 +969,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (i3.jpg)."
+      "description": "69×68px JPG visual ('I3') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_i4_jpg",
@@ -981,7 +981,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (i4.jpg)."
+      "description": "54×52px JPG visual ('I4') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_i5_jpg",
@@ -993,7 +993,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (i5.jpg)."
+      "description": "70×71px JPG visual ('I5') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_i6_jpg",
@@ -1005,7 +1005,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (i6.jpg)."
+      "description": "62×59px JPG visual ('I6') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_i7_jpg",
@@ -1017,7 +1017,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (i7.jpg)."
+      "description": "69×69px JPG visual ('I7') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_i8_jpg",
@@ -1029,7 +1029,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (i8.jpg)."
+      "description": "62×61px JPG visual ('I8') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_i9_jpg",
@@ -1041,7 +1041,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (i9.jpg)."
+      "description": "87×87px JPG visual ('I9') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_image_0056_jpg",
@@ -1053,7 +1053,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (image_0056.jpg)."
+      "description": "198×140px JPG visual ('Image 0056') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_image_0067_jpg",
@@ -1065,7 +1065,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (image_0067.jpg)."
+      "description": "368×250px JPG visual ('Image 0067') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_image_0128_jpg",
@@ -1077,7 +1077,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (image_0128.jpg)."
+      "description": "432×259px JPG visual ('Image 0128') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_image_0193_jpg",
@@ -1089,7 +1089,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (image_0193.jpg)."
+      "description": "200×144px JPG visual ('Image 0193') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_image_0196_jpg",
@@ -1101,7 +1101,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (image_0196.jpg)."
+      "description": "150×194px JPG visual ('Image 0196') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_image_0332_jpg",
@@ -1113,7 +1113,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (image_0332.jpg)."
+      "description": "250×184px JPG visual ('Image 0332') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_ai_project_ai_p2_2406778_darisdzakwanhoesien_ai_p2_2406778_darisdzakwanhoesien_keyboardagents_py",
@@ -1125,7 +1125,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (keyboardAgents.py)."
+      "description": "Python script defining KeyboardAgent, KeyboardAgent2 (keyboardAgents.py)."
     },
     {
       "id": "artificial_intelligent_ai_project_ai_p2_2406778_darisdzakwanhoesien_ai_p2_2406778_darisdzakwanhoesien_layout_py",
@@ -1137,7 +1137,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (layout.py)."
+      "description": "Python script defining Layout, getLayout, tryToLoad (layout.py)."
     },
     {
       "id": "artificial_intelligent_mira_py",
@@ -1149,7 +1149,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (mira.py)."
+      "description": "Python script defining MiraClassifier (mira.py)."
     },
     {
       "id": "artificial_intelligent_mostfrequent_py",
@@ -1161,7 +1161,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (mostFrequent.py)."
+      "description": "Python script defining MostFrequentClassifier (mostFrequent.py)."
     },
     {
       "id": "artificial_intelligent_naivebayes_py",
@@ -1173,7 +1173,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (naiveBayes.py)."
+      "description": "Python script defining NaiveBayesClassifier (naiveBayes.py)."
     },
     {
       "id": "artificial_intelligent_ai_project_ai_p2_2406778_darisdzakwanhoesien_ai_p2_2406778_darisdzakwanhoesien_pacman_py",
@@ -1185,7 +1185,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (pacman.py)."
+      "description": "Pacman.py holds the logic for the classic pacman game along with the main"
     },
     {
       "id": "artificial_intelligent_ai_project_ai_p2_2406778_darisdzakwanhoesien_ai_p2_2406778_darisdzakwanhoesien_pacmanagents_py",
@@ -1197,7 +1197,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (pacmanAgents.py)."
+      "description": "Python script defining LeftTurnAgent, GreedyAgent, scoreEvaluation (pacmanAgents.py)."
     },
     {
       "id": "artificial_intelligent_perceptron_py",
@@ -1209,7 +1209,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (perceptron.py)."
+      "description": "Python script defining PerceptronClassifier (perceptron.py)."
     },
     {
       "id": "artificial_intelligent_perceptron_pacman_py",
@@ -1221,7 +1221,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (perceptron_pacman.py)."
+      "description": "Python script defining PerceptronClassifierPacman (perceptron_pacman.py)."
     },
     {
       "id": "artificial_intelligent_ai_project_ai_p2_2406778_darisdzakwanhoesien_ai_p2_2406778_darisdzakwanhoesien_projectparams_py",
@@ -1233,7 +1233,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (projectParams.py)."
+      "description": "projectParams.py ---------------- Licensing Information:  You are free to use or extend these projects for educational purposes provided that (1) you do not distribute or publish solutions, (2) you retain this notice, and (3) you provide cl..."
     },
     {
       "id": "artificial_intelligent_samples_py",
@@ -1245,7 +1245,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (samples.py)."
+      "description": "Python script defining Datum, loadDataFile, readlines, loadLabelsFile, loadPacmanStatesFile... (samples.py)."
     },
     {
       "id": "artificial_intelligent_ai_project_ai_p2_2406778_darisdzakwanhoesien_ai_p2_2406778_darisdzakwanhoesien_testclasses_py",
@@ -1257,7 +1257,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (testClasses.py)."
+      "description": "Python script defining Question, PassAllTestsQuestion, HackedPartialCreditQuestion, Q6PartialCreditQuestion, PartialCreditQuestion... (testClasses.py)."
     },
     {
       "id": "artificial_intelligent_ai_project_ai_p2_2406778_darisdzakwanhoesien_ai_p2_2406778_darisdzakwanhoesien_testparser_py",
@@ -1269,7 +1269,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (testParser.py)."
+      "description": "Python script defining TestParser, emitTestDict (testParser.py)."
     },
     {
       "id": "artificial_intelligent_ai_project_ai_p2_2406778_darisdzakwanhoesien_ai_p2_2406778_darisdzakwanhoesien_textdisplay_py",
@@ -1281,7 +1281,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (textDisplay.py)."
+      "description": "Python script defining NullGraphics, PacmanGraphics (textDisplay.py)."
     },
     {
       "id": "artificial_intelligent_ai_project_ai_p2_2406778_darisdzakwanhoesien_ai_p2_2406778_darisdzakwanhoesien_util_py",
@@ -1293,7 +1293,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (util.py)."
+      "description": "Python script defining FixedRandom, Stack, Queue, PriorityQueue, PriorityQueueWithFunction... (util.py)."
     },
     {
       "id": "artificial_intelligent_readme_md",
@@ -1305,7 +1305,7 @@
         "markdown",
         "md"
       ],
-      "description": "Markdown from Artificial Intelligence (README.md)."
+      "description": "This folder contains a collection of exercises, notebooks, and scripts related to fundamental and advanced topics in artificial intelligence. The materials cover classical search algorithms, constraint satisfaction problems, reinforcement learning, and machine..."
     },
     {
       "id": "artificial_intelligent_ai_ipynb",
@@ -1317,7 +1317,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Artificial Intelligence (ai.ipynb)."
+      "description": "Jupyter notebook 'Ai' in Artificial Intelligence (artificial intelligent)."
     },
     {
       "id": "artificial_intelligent_ai_exercise1_q2_q3_png",
@@ -1329,7 +1329,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Artificial Intelligence (ai_exercise1_q2_q3.png)."
+      "description": "562×450px PNG visual ('Ai Exercise1 Q2 Q3') in Artificial Intelligence / artificial intelligent."
     },
     {
       "id": "artificial_intelligent_exercise_3_py",
@@ -1341,7 +1341,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (exercise_3.py)."
+      "description": "Python script defining is_valid, backtrack_all (exercise_3.py)."
     },
     {
       "id": "artificial_intelligent_exercise_4_ipynb",
@@ -1353,7 +1353,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Artificial Intelligence (exercise_4.ipynb)."
+      "description": "Jupyter notebook 'Exercise 4' in Artificial Intelligence (artificial intelligent)."
     },
     {
       "id": "artificial_intelligent_exercise_4_py",
@@ -1365,7 +1365,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (exercise_4.py)."
+      "description": "Python script defining perceptron_update (exercise_4.py)."
     },
     {
       "id": "artificial_intelligent_exercise5_ipynb",
@@ -1377,7 +1377,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Artificial Intelligence (exercise5.ipynb)."
+      "description": "Jupyter notebook 'Exercise5' in Artificial Intelligence (exercise 5)."
     },
     {
       "id": "artificial_intelligent_task_copy_ipynb",
@@ -1389,7 +1389,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Artificial Intelligence (task copy.ipynb)."
+      "description": "Jupyter notebook 'Task Copy' in Artificial Intelligence (exercise 5)."
     },
     {
       "id": "artificial_intelligent_task_ipynb",
@@ -1401,7 +1401,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Artificial Intelligence (task.ipynb)."
+      "description": "Jupyter notebook 'Task' in Artificial Intelligence (exercise 5)."
     },
     {
       "id": "artificial_intelligent_q6_ipynb",
@@ -1413,7 +1413,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Artificial Intelligence (q6.ipynb)."
+      "description": "Jupyter notebook 'Q6' in Artificial Intelligence (exercise 6)."
     },
     {
       "id": "artificial_intelligent_q6_final_py",
@@ -1425,7 +1425,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (q6_final.py)."
+      "description": "PY source file in exercise_6 (q6_final.py)."
     },
     {
       "id": "artificial_intelligent_test_ipynb",
@@ -1437,7 +1437,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Artificial Intelligence (test.ipynb)."
+      "description": "Jupyter notebook 'Test' in Artificial Intelligence (exercise 6)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p1_2406778_darisdzakwanhoesien_autograder_py",
@@ -1449,7 +1449,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (autograder.py)."
+      "description": "Python script defining readCommand, confirmGenerate, setModuleName, loadModuleFile, readFile... (autograder.py)."
     },
     {
       "id": "artificial_intelligent_data_py",
@@ -1461,7 +1461,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (data.py)."
+      "description": "Python script defining extract_content_from_ipynb, export_code_and_directory_list (data.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p1_2406778_darisdzakwanhoesien_eightpuzzle_py",
@@ -1473,7 +1473,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (eightpuzzle.py)."
+      "description": "Python script defining EightPuzzleState, EightPuzzleSearchProblem, loadEightPuzzle, createRandomEightPuzzle (eightpuzzle.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p1_2406778_darisdzakwanhoesien_game_py",
@@ -1485,7 +1485,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (game.py)."
+      "description": "Python script defining Agent, Directions, Configuration, AgentState, Grid... (game.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p1_2406778_darisdzakwanhoesien_ghostagents_py",
@@ -1497,7 +1497,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (ghostAgents.py)."
+      "description": "Python script defining GhostAgent, RandomGhost, DirectionalGhost (ghostAgents.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p1_2406778_darisdzakwanhoesien_grading_py",
@@ -1509,7 +1509,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (grading.py)."
+      "description": "Common code for autograders"
     },
     {
       "id": "artificial_intelligent_final_code_ai_p1_2406778_darisdzakwanhoesien_graphicsdisplay_py",
@@ -1521,7 +1521,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (graphicsDisplay.py)."
+      "description": "Python script defining InfoPane, PacmanGraphics, FirstPersonPacmanGraphics, add, saveFrame (graphicsDisplay.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p1_2406778_darisdzakwanhoesien_graphicsutils_py",
@@ -1533,7 +1533,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (graphicsUtils.py)."
+      "description": "Python script defining formatColor, colorToVector, sleep, begin_graphics, _leftclick... (graphicsUtils.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p1_2406778_darisdzakwanhoesien_keyboardagents_py",
@@ -1545,7 +1545,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (keyboardAgents.py)."
+      "description": "Python script defining KeyboardAgent, KeyboardAgent2 (keyboardAgents.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p1_2406778_darisdzakwanhoesien_layout_py",
@@ -1557,7 +1557,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (layout.py)."
+      "description": "Python script defining Layout, getLayout, tryToLoad (layout.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p1_2406778_darisdzakwanhoesien_pacman_py",
@@ -1569,7 +1569,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (pacman.py)."
+      "description": "Pacman.py holds the logic for the classic pacman game along with the main"
     },
     {
       "id": "artificial_intelligent_final_code_ai_p1_2406778_darisdzakwanhoesien_pacmanagents_py",
@@ -1581,7 +1581,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (pacmanAgents.py)."
+      "description": "Python script defining LeftTurnAgent, GreedyAgent, scoreEvaluation (pacmanAgents.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p1_2406778_darisdzakwanhoesien_projectparams_py",
@@ -1593,7 +1593,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (projectParams.py)."
+      "description": "projectParams.py ---------------- Licensing Information:  You are free to use or extend these projects for educational purposes provided that (1) you do not distribute or publish solutions, (2) you retain this notice, and (3) you provide cl..."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p1_2406778_darisdzakwanhoesien_search_py",
@@ -1605,7 +1605,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (search.py)."
+      "description": "In search.py, you will implement generic search algorithms which are called by"
     },
     {
       "id": "artificial_intelligent_final_code_ai_p1_2406778_darisdzakwanhoesien_searchagents_py",
@@ -1617,7 +1617,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (searchAgents.py)."
+      "description": "This file contains all of the agents that can be selected to control Pacman.  To"
     },
     {
       "id": "artificial_intelligent_final_code_ai_p1_2406778_darisdzakwanhoesien_searchtestclasses_py",
@@ -1629,7 +1629,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (searchTestClasses.py)."
+      "description": "Python script defining wrap_solution, followAction, followPath, checkSolution, GraphSearch... (searchTestClasses.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p1_2406778_darisdzakwanhoesien_submission_autograder_py",
@@ -1641,7 +1641,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (submission_autograder.py)."
+      "description": "-*- coding: utf-8 -*-"
     },
     {
       "id": "artificial_intelligent_final_code_ai_p1_2406778_darisdzakwanhoesien_testclasses_py",
@@ -1653,7 +1653,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (testClasses.py)."
+      "description": "Python script defining Question, PassAllTestsQuestion, ExtraCreditPassAllTestsQuestion, HackedPartialCreditQuestion, Q6PartialCreditQuestion... (testClasses.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p1_2406778_darisdzakwanhoesien_testparser_py",
@@ -1665,7 +1665,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (testParser.py)."
+      "description": "Python script defining TestParser, emitTestDict (testParser.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p1_2406778_darisdzakwanhoesien_textdisplay_py",
@@ -1677,7 +1677,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (textDisplay.py)."
+      "description": "Python script defining NullGraphics, PacmanGraphics (textDisplay.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p1_2406778_darisdzakwanhoesien_util_py",
@@ -1689,7 +1689,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (util.py)."
+      "description": "Python script defining FixedRandom, Stack, Queue, PriorityQueue, PriorityQueueWithFunction... (util.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_answers_py",
@@ -1701,7 +1701,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (answers.py)."
+      "description": "Python script defining q2 (answers.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_autograder_py",
@@ -1713,7 +1713,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (autograder.py)."
+      "description": "Python script defining readCommand, confirmGenerate, setModuleName, loadModuleFile, readFile... (autograder.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_classificationagents_py",
@@ -1725,7 +1725,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (classificationAgents.py)."
+      "description": "Python script defining DummyOptions, ClassifierAgent, scoreEvaluation (classificationAgents.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_classificationmethod_py",
@@ -1737,7 +1737,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (classificationMethod.py)."
+      "description": "Python script defining ClassificationMethod (classificationMethod.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_classificationtestclasses_py",
@@ -1749,7 +1749,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (classificationTestClasses.py)."
+      "description": "Python script defining readDigitData, readSuicideData, readContestData, tinyDataSet, tinyDataSetPeceptronAndMira... (classificationTestClasses.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_data_py",
@@ -1761,7 +1761,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (data.py)."
+      "description": "Python script defining extract_content_from_ipynb, export_code_and_directory_list (data.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_dataclassifier_py",
@@ -1773,7 +1773,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (dataClassifier.py)."
+      "description": "Python script defining basicFeatureExtractorDigit, basicFeatureExtractorFace, enhancedFeatureExtractorDigit, basicFeatureExtractorPacman, enhancedFeatureExtractorPacman... (dataClassifier.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_game_py",
@@ -1785,7 +1785,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (game.py)."
+      "description": "Python script defining Agent, Directions, Configuration, AgentState, Grid... (game.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_ghostagents_py",
@@ -1797,7 +1797,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (ghostAgents.py)."
+      "description": "Python script defining GhostAgent, RandomGhost, DirectionalGhost (ghostAgents.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_grading_py",
@@ -1809,7 +1809,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (grading.py)."
+      "description": "Common code for autograders"
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_graphicsdisplay_py",
@@ -1821,7 +1821,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (graphicsDisplay.py)."
+      "description": "Python script defining InfoPane, PacmanGraphics, FirstPersonPacmanGraphics, add, saveFrame (graphicsDisplay.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_graphicsutils_py",
@@ -1833,7 +1833,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (graphicsUtils.py)."
+      "description": "Python script defining formatColor, colorToVector, sleep, begin_graphics, _leftclick... (graphicsUtils.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_2002_08_07_img_1578_0_jpg",
@@ -1845,7 +1845,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (2002_08_07_img_1578.0.jpg)."
+      "description": "86×86px JPG visual ('2002 08 07 Img 1578.0') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_2002_09_05_img_12098_0_jpg",
@@ -1857,7 +1857,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (2002_09_05_img_12098.0.jpg)."
+      "description": "86×86px JPG visual ('2002 09 05 Img 12098.0') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_2002_09_26_img_513_1_jpg",
@@ -1869,7 +1869,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (2002_09_26_img_513.1.jpg)."
+      "description": "86×86px JPG visual ('2002 09 26 Img 513.1') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_2002_10_17_img_647_0_jpg",
@@ -1881,7 +1881,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (2002_10_17_img_647.0.jpg)."
+      "description": "86×86px JPG visual ('2002 10 17 Img 647.0') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_2002_10_30_img_478_0_jpg",
@@ -1893,7 +1893,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (2002_10_30_img_478.0.jpg)."
+      "description": "86×81px JPG visual ('2002 10 30 Img 478.0') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_2002_10_31_img_507_0_jpg",
@@ -1905,7 +1905,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (2002_10_31_img_507.0.jpg)."
+      "description": "86×86px JPG visual ('2002 10 31 Img 507.0') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_2003_02_13_img_642_0_jpg",
@@ -1917,7 +1917,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (2003_02_13_img_642.0.jpg)."
+      "description": "86×86px JPG visual ('2003 02 13 Img 642.0') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_2003_05_15_img_1197_0_jpg",
@@ -1929,7 +1929,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (2003_05_15_img_1197.0.jpg)."
+      "description": "86×86px JPG visual ('2003 05 15 Img 1197.0') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_2003_07_04_img_502_0_jpg",
@@ -1941,7 +1941,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (2003_07_04_img_502.0.jpg)."
+      "description": "86×86px JPG visual ('2003 07 04 Img 502.0') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_2003_07_12_img_589_0_jpg",
@@ -1953,7 +1953,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (2003_07_12_img_589.0.jpg)."
+      "description": "86×86px JPG visual ('2003 07 12 Img 589.0') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_i1_jpg",
@@ -1965,7 +1965,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (i1.jpg)."
+      "description": "61×55px JPG visual ('I1') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_i2_jpg",
@@ -1977,7 +1977,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (i2.jpg)."
+      "description": "63×65px JPG visual ('I2') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_i3_jpg",
@@ -1989,7 +1989,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (i3.jpg)."
+      "description": "69×68px JPG visual ('I3') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_i4_jpg",
@@ -2001,7 +2001,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (i4.jpg)."
+      "description": "54×52px JPG visual ('I4') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_i5_jpg",
@@ -2013,7 +2013,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (i5.jpg)."
+      "description": "70×71px JPG visual ('I5') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_i6_jpg",
@@ -2025,7 +2025,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (i6.jpg)."
+      "description": "62×59px JPG visual ('I6') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_i7_jpg",
@@ -2037,7 +2037,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (i7.jpg)."
+      "description": "69×69px JPG visual ('I7') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_i8_jpg",
@@ -2049,7 +2049,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (i8.jpg)."
+      "description": "62×61px JPG visual ('I8') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_i9_jpg",
@@ -2061,7 +2061,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (i9.jpg)."
+      "description": "87×87px JPG visual ('I9') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_image_0056_jpg",
@@ -2073,7 +2073,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (image_0056.jpg)."
+      "description": "198×140px JPG visual ('Image 0056') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_image_0067_jpg",
@@ -2085,7 +2085,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (image_0067.jpg)."
+      "description": "368×250px JPG visual ('Image 0067') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_image_0128_jpg",
@@ -2097,7 +2097,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (image_0128.jpg)."
+      "description": "432×259px JPG visual ('Image 0128') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_image_0193_jpg",
@@ -2109,7 +2109,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (image_0193.jpg)."
+      "description": "200×144px JPG visual ('Image 0193') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_image_0196_jpg",
@@ -2121,7 +2121,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (image_0196.jpg)."
+      "description": "150×194px JPG visual ('Image 0196') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_images_image_0332_jpg",
@@ -2133,7 +2133,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Artificial Intelligence (image_0332.jpg)."
+      "description": "250×184px JPG visual ('Image 0332') in Artificial Intelligence / images."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_keyboardagents_py",
@@ -2145,7 +2145,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (keyboardAgents.py)."
+      "description": "Python script defining KeyboardAgent, KeyboardAgent2 (keyboardAgents.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_layout_py",
@@ -2157,7 +2157,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (layout.py)."
+      "description": "Python script defining Layout, getLayout, tryToLoad (layout.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_mira_py",
@@ -2169,7 +2169,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (mira.py)."
+      "description": "Python script defining MiraClassifier (mira.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_mostfrequent_py",
@@ -2181,7 +2181,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (mostFrequent.py)."
+      "description": "Python script defining MostFrequentClassifier (mostFrequent.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_naivebayes_py",
@@ -2193,7 +2193,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (naiveBayes.py)."
+      "description": "Python script defining NaiveBayesClassifier (naiveBayes.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_pacman_py",
@@ -2205,7 +2205,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (pacman.py)."
+      "description": "Pacman.py holds the logic for the classic pacman game along with the main"
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_pacmanagents_py",
@@ -2217,7 +2217,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (pacmanAgents.py)."
+      "description": "Python script defining LeftTurnAgent, GreedyAgent, scoreEvaluation (pacmanAgents.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_perceptron_py",
@@ -2229,7 +2229,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (perceptron.py)."
+      "description": "Python script defining PerceptronClassifier (perceptron.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_perceptron_pacman_py",
@@ -2241,7 +2241,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (perceptron_pacman.py)."
+      "description": "Python script defining PerceptronClassifierPacman (perceptron_pacman.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_projectparams_py",
@@ -2253,7 +2253,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (projectParams.py)."
+      "description": "projectParams.py ---------------- Licensing Information:  You are free to use or extend these projects for educational purposes provided that (1) you do not distribute or publish solutions, (2) you retain this notice, and (3) you provide cl..."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_samples_py",
@@ -2265,7 +2265,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (samples.py)."
+      "description": "Python script defining Datum, loadDataFile, readlines, loadLabelsFile, loadPacmanStatesFile... (samples.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_testclasses_py",
@@ -2277,7 +2277,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (testClasses.py)."
+      "description": "Python script defining Question, PassAllTestsQuestion, HackedPartialCreditQuestion, Q6PartialCreditQuestion, PartialCreditQuestion... (testClasses.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_testparser_py",
@@ -2289,7 +2289,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (testParser.py)."
+      "description": "Python script defining TestParser, emitTestDict (testParser.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_textdisplay_py",
@@ -2301,7 +2301,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (textDisplay.py)."
+      "description": "Python script defining NullGraphics, PacmanGraphics (textDisplay.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_p2_2406778_darisdzakwanhoesien_util_py",
@@ -2313,7 +2313,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (util.py)."
+      "description": "Python script defining FixedRandom, Stack, Queue, PriorityQueue, PriorityQueueWithFunction... (util.py)."
     },
     {
       "id": "artificial_intelligent_ai_exercise1_a_star_py",
@@ -2325,7 +2325,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (ai_exercise1_a_star.py)."
+      "description": "Python script defining plot_grid, manhattan_heuristic, a_star_search_visual (ai_exercise1_a_star.py)."
     },
     {
       "id": "artificial_intelligent_ai_exercise1_dfs_py",
@@ -2337,7 +2337,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (ai_exercise1_dfs.py)."
+      "description": "Python script defining plot_grid, depth_first_search_visual (ai_exercise1_dfs.py)."
     },
     {
       "id": "artificial_intelligent_ai_exercise1_dfs_tree_py",
@@ -2349,7 +2349,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (ai_exercise1_dfs_tree.py)."
+      "description": "Python script defining plot_grid, depth_first_search_tree (ai_exercise1_dfs_tree.py)."
     },
     {
       "id": "artificial_intelligent_ai_exercise1_ucs_py",
@@ -2361,7 +2361,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (ai_exercise1_ucs.py)."
+      "description": "Python script defining plot_grid, uniform_cost_search_visual (ai_exercise1_ucs.py)."
     },
     {
       "id": "artificial_intelligent_ai_exercise2_bayesian_network_py",
@@ -2373,7 +2373,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (ai_exercise2_bayesian_network.py)."
+      "description": "PY source file in ai_exercise (ai_exercise2_bayesian_network.py)."
     },
     {
       "id": "artificial_intelligent_ai_exercise2_variable_elimination_py",
@@ -2385,7 +2385,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (ai_exercise2_variable_elimination.py)."
+      "description": "PY source file in ai_exercise (ai_exercise2_variable_elimination.py)."
     },
     {
       "id": "artificial_intelligent_ai_exercise_3_py",
@@ -2397,7 +2397,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (ai_exercise_3.py)."
+      "description": "Python script defining is_valid, backtrack_all (ai_exercise_3.py)."
     },
     {
       "id": "artificial_intelligent_ai_exercise_4_py",
@@ -2409,7 +2409,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (ai_exercise_4.py)."
+      "description": "Python script defining perceptron_update (ai_exercise_4.py)."
     },
     {
       "id": "artificial_intelligent_ai_exercise_5_py",
@@ -2421,7 +2421,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (ai_exercise_5.py)."
+      "description": "PY source file in ai_exercise (ai_exercise_5.py)."
     },
     {
       "id": "artificial_intelligent_ai_exercise_6_final_py",
@@ -2433,7 +2433,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (ai_exercise_6_final.py)."
+      "description": "PY source file in ai_exercise (ai_exercise_6_final.py)."
     },
     {
       "id": "artificial_intelligent_final_code_ai_exercise_data_py",
@@ -2445,7 +2445,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (data.py)."
+      "description": "Python script defining extract_content_from_ipynb, export_code_and_directory_list (data.py)."
     },
     {
       "id": "artificial_intelligent_final_code_data_py",
@@ -2457,7 +2457,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Artificial Intelligence (data.py)."
+      "description": "Python script defining extract_content_from_ipynb, export_code_and_directory_list (data.py)."
     },
     {
       "id": "artificial_intelligent_bayesian_ipynb",
@@ -2469,7 +2469,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Artificial Intelligence (bayesian.ipynb)."
+      "description": "Jupyter notebook 'Bayesian' in Artificial Intelligence (supplementary)."
     },
     {
       "id": "bigdata_2009_1000_csv",
@@ -2481,7 +2481,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Big Data Processing & Analysis (2009_1000.csv)."
+      "description": "CSV dataset with 1,000 rows and 28 columns (FL_DATE, OP_CARRIER, OP_CARRIER_FL_NUM, ORIGIN, DEST, CRS_DEP_TIME, +22 more)."
     },
     {
       "id": "bigdata_readme_md",
@@ -2493,7 +2493,7 @@
         "markdown",
         "md"
       ],
-      "description": "Markdown from Big Data Processing & Analysis (README.md)."
+      "description": "This notebook performs climate data analysis using PySpark and Python visualization libraries. The main steps include:"
     },
     {
       "id": "bigdata_average_rainfall_by_month_png",
@@ -2505,7 +2505,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Big Data Processing & Analysis (average_rainfall_by_month.png)."
+      "description": "790×390px PNG visual ('Average Rainfall By Month') in Big Data Processing & Analysis / bigdata."
     },
     {
       "id": "bigdata_average_temp_by_month_png",
@@ -2517,7 +2517,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Big Data Processing & Analysis (average_temp_by_month.png)."
+      "description": "790×390px PNG visual ('Average Temp By Month') in Big Data Processing & Analysis / bigdata."
     },
     {
       "id": "bigdata_avg_temp_by_hour_of_day_png",
@@ -2529,7 +2529,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Big Data Processing & Analysis (avg_temp_by_hour_of_day.png)."
+      "description": "790×390px PNG visual ('Avg Temp By Hour Of Day') in Big Data Processing & Analysis / bigdata."
     },
     {
       "id": "bigdata_avg_wind_by_hour_of_day_png",
@@ -2541,7 +2541,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Big Data Processing & Analysis (avg_wind_by_hour_of_day.png)."
+      "description": "790×390px PNG visual ('Avg Wind By Hour Of Day') in Big Data Processing & Analysis / bigdata."
     },
     {
       "id": "bigdata_bdpa_exercise_01_ipynb",
@@ -2553,7 +2553,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Big Data Processing & Analysis (bdpa_exercise_01.ipynb)."
+      "description": "This notebook performs climate data analysis using PySpark and Python visualization libraries. The main steps include:"
     },
     {
       "id": "bigdata_bdpa_exercise_02_ipynb",
@@ -2565,7 +2565,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Big Data Processing & Analysis (bdpa_exercise_02.ipynb)."
+      "description": "This notebook demonstrates a machine learning classification task on climate data using PySpark's MLlib. The key steps include:"
     },
     {
       "id": "bigdata_bdpa_exercise_03_ipynb",
@@ -2577,7 +2577,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Big Data Processing & Analysis (bdpa_exercise_03.ipynb)."
+      "description": "This notebook performs a classification task on climate data using PySpark. The main steps include:"
     },
     {
       "id": "bigdata_data_ipynb",
@@ -2589,7 +2589,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Big Data Processing & Analysis (data.ipynb)."
+      "description": "This notebook performs basic data handling and preparation tasks using pandas. The key steps include:"
     },
     {
       "id": "bigdata_evaluation_notebook_ipynb",
@@ -2601,7 +2601,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Big Data Processing & Analysis (evaluation_notebook.ipynb)."
+      "description": "This notebook is used for data exploration and preprocessing on a games dataset using PySpark. The main steps include:"
     },
     {
       "id": "bigdata_exercise_2_ipynb",
@@ -2613,7 +2613,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Big Data Processing & Analysis (exercise_2.ipynb)."
+      "description": "Jupyter notebook 'Exercise 2' in Big Data Processing & Analysis (bigdata)."
     },
     {
       "id": "bigdata_exercise_3_ipynb",
@@ -2625,7 +2625,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Big Data Processing & Analysis (exercise_3.ipynb)."
+      "description": "Jupyter notebook 'Exercise 3' in Big Data Processing & Analysis (bigdata)."
     },
     {
       "id": "bigdata_hly1075_cleaned_csv",
@@ -2637,7 +2637,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Big Data Processing & Analysis (hly1075_cleaned.csv)."
+      "description": "CSV dataset with 587,711 rows and 15 columns (date, ind, rain, ind, temp, ind, +9 more)."
     },
     {
       "id": "bigdata_humidity_dew_point_png",
@@ -2649,7 +2649,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Big Data Processing & Analysis (humidity_dew_point.png)."
+      "description": "590×490px PNG visual ('Humidity Dew Point') in Big Data Processing & Analysis / bigdata."
     },
     {
       "id": "bigdata_download_1_png",
@@ -2661,7 +2661,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Big Data Processing & Analysis (download (1).png)."
+      "description": "1187×790px PNG visual ('Download (1)') in Big Data Processing & Analysis / outputs."
     },
     {
       "id": "bigdata_download_2_png",
@@ -2673,7 +2673,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Big Data Processing & Analysis (download (2).png)."
+      "description": "1190×590px PNG visual ('Download (2)') in Big Data Processing & Analysis / outputs."
     },
     {
       "id": "bigdata_download_3_png",
@@ -2685,7 +2685,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Big Data Processing & Analysis (download (3).png)."
+      "description": "1189×590px PNG visual ('Download (3)') in Big Data Processing & Analysis / outputs."
     },
     {
       "id": "bigdata_download_png",
@@ -2697,7 +2697,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Big Data Processing & Analysis (download.png)."
+      "description": "790×604px PNG visual ('Download') in Big Data Processing & Analysis / outputs."
     },
     {
       "id": "bigdata_feature_importance_png",
@@ -2709,7 +2709,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Big Data Processing & Analysis (feature_importance.png)."
+      "description": "2970×1765px PNG visual ('Feature Importance') in Big Data Processing & Analysis / outputs."
     },
     {
       "id": "bigdata_genres_wordcloud_png",
@@ -2721,7 +2721,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Big Data Processing & Analysis (genres_wordcloud.png)."
+      "description": "1600×1215px PNG visual ('Genres Wordcloud') in Big Data Processing & Analysis / outputs."
     },
     {
       "id": "bigdata_metrics_comparison_png",
@@ -2733,7 +2733,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Big Data Processing & Analysis (metrics_comparison.png)."
+      "description": "1920×1440px PNG visual ('Metrics Comparison') in Big Data Processing & Analysis / outputs."
     },
     {
       "id": "bigdata_output_png",
@@ -2745,7 +2745,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Big Data Processing & Analysis (output.png)."
+      "description": "1189×590px PNG visual ('Output') in Big Data Processing & Analysis / outputs."
     },
     {
       "id": "bigdata_output_1_png",
@@ -2757,7 +2757,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Big Data Processing & Analysis (output_1.png)."
+      "description": "1505×287px PNG visual ('Output 1') in Big Data Processing & Analysis / outputs."
     },
     {
       "id": "bigdata_output_2_png",
@@ -2769,7 +2769,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Big Data Processing & Analysis (output_2.png)."
+      "description": "1489×269px PNG visual ('Output 2') in Big Data Processing & Analysis / outputs."
     },
     {
       "id": "bigdata_tags_wordcloud_png",
@@ -2781,7 +2781,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Big Data Processing & Analysis (tags_wordcloud.png)."
+      "description": "1600×1215px PNG visual ('Tags Wordcloud') in Big Data Processing & Analysis / outputs."
     },
     {
       "id": "bigdata_temperature_vapour_pressure_png",
@@ -2793,7 +2793,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Big Data Processing & Analysis (temperature_vapour_pressure.png)."
+      "description": "590×490px PNG visual ('Temperature Vapour Pressure') in Big Data Processing & Analysis / bigdata."
     },
     {
       "id": "bigdata_weather_data_hly1075_cleaned_csv",
@@ -2805,7 +2805,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Big Data Processing & Analysis (hly1075_cleaned.csv)."
+      "description": "CSV dataset with 587,711 rows and 15 columns (date, ind, rain, ind, temp, ind, +9 more)."
     },
     {
       "id": "bigdata_wind_speed_by_temp_png",
@@ -2817,7 +2817,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Big Data Processing & Analysis (wind_speed_by_temp.png)."
+      "description": "590×490px PNG visual ('Wind Speed By Temp') in Big Data Processing & Analysis / bigdata."
     },
     {
       "id": "computer_graphics_github_cg_assignment2_py",
@@ -2829,7 +2829,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Computer Graphics (CG_assignment2.py)."
+      "description": "Python script defining read_file, GLContext, Win (CG_assignment2.py)."
     },
     {
       "id": "computer_graphics_github_fragment_shader_glsl",
@@ -2841,7 +2841,7 @@
         "code",
         "glsl"
       ],
-      "description": "Code from Computer Graphics (fragment_shader.glsl)."
+      "description": "version 330 core"
     },
     {
       "id": "computer_graphics_github_uvmap_png",
@@ -2853,7 +2853,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Computer Graphics (uvmap.png)."
+      "description": "512×512px PNG visual ('Uvmap') in Computer Graphics / object."
     },
     {
       "id": "computer_graphics_github_uvtemplate_png",
@@ -2865,7 +2865,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Computer Graphics (uvtemplate.png)."
+      "description": "512×512px PNG visual ('Uvtemplate') in Computer Graphics / resources."
     },
     {
       "id": "computer_graphics_github_vertex_shader_glsl",
@@ -2877,7 +2877,7 @@
         "code",
         "glsl"
       ],
-      "description": "Code from Computer Graphics (vertex_shader.glsl)."
+      "description": "version 330 core"
     },
     {
       "id": "computer_graphics_github_init_py",
@@ -2889,7 +2889,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Computer Graphics (__init__.py)."
+      "description": "PY source file in utils (__init__.py)."
     },
     {
       "id": "computer_graphics_github_glut_window_py",
@@ -2901,7 +2901,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Computer Graphics (glut_window.py)."
+      "description": "Python script defining GlutWindow (glut_window.py)."
     },
     {
       "id": "computer_graphics_github_mvp_controller_py",
@@ -2913,7 +2913,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Computer Graphics (mvp_controller.py)."
+      "description": "Python script defining MVPController (mvp_controller.py)."
     },
     {
       "id": "computer_graphics_github_obj_loader_py",
@@ -2925,7 +2925,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Computer Graphics (obj_loader.py)."
+      "description": "Python script defining ObjLoader (obj_loader.py)."
     },
     {
       "id": "computer_graphics_github_texture_loader_py",
@@ -2937,7 +2937,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Computer Graphics (texture_loader.py)."
+      "description": "Python script defining TextureLoader (texture_loader.py)."
     },
     {
       "id": "computer_graphics_github_cg_assignment1_py",
@@ -2949,7 +2949,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Computer Graphics (CG_assignment1.py)."
+      "description": "Python script defining read_file, GLContext, Win (CG_assignment1.py)."
     },
     {
       "id": "computer_graphics_github_computer_graphics_assignment1_shaders_fragment_shader_glsl",
@@ -2961,7 +2961,7 @@
         "code",
         "glsl"
       ],
-      "description": "Code from Computer Graphics (fragment_shader.glsl)."
+      "description": "version 120"
     },
     {
       "id": "computer_graphics_github_computer_graphics_assignment1_shaders_vertex_shader_glsl",
@@ -2973,7 +2973,7 @@
         "code",
         "glsl"
       ],
-      "description": "Code from Computer Graphics (vertex_shader.glsl)."
+      "description": "version 120"
     },
     {
       "id": "computer_graphics_github_computer_graphics_assignment1_utils_glut_window_py",
@@ -2985,7 +2985,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Computer Graphics (glut_window.py)."
+      "description": "Python script defining GlutWindow (glut_window.py)."
     },
     {
       "id": "computer_graphics_github_computer_graphics_assignment1_utils_mvp_controller_py",
@@ -2997,7 +2997,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Computer Graphics (mvp_controller.py)."
+      "description": "Python script defining MVPController (mvp_controller.py)."
     },
     {
       "id": "computer_graphics_github_computer_graphics_fragment_shader_glsl",
@@ -3009,7 +3009,7 @@
         "code",
         "glsl"
       ],
-      "description": "Code from Computer Graphics (fragment_shader.glsl)."
+      "description": "version 430 core"
     },
     {
       "id": "computer_graphics_github_new_fragment_shader_glsl",
@@ -3021,7 +3021,7 @@
         "code",
         "glsl"
       ],
-      "description": "Code from Computer Graphics (new_fragment_shader.glsl)."
+      "description": "version 120"
     },
     {
       "id": "computer_graphics_github_new_vertex_shader_glsl",
@@ -3033,7 +3033,7 @@
         "code",
         "glsl"
       ],
-      "description": "Code from Computer Graphics (new_vertex_shader.glsl)."
+      "description": "version 120"
     },
     {
       "id": "computer_graphics_github_computer_graphics_vertex_shader_glsl",
@@ -3045,7 +3045,7 @@
         "code",
         "glsl"
       ],
-      "description": "Code from Computer Graphics (vertex_shader.glsl)."
+      "description": "version 430 core"
     },
     {
       "id": "computer_graphics_github_shader_assignment3_fragment_shader_glsl",
@@ -3057,7 +3057,7 @@
         "code",
         "glsl"
       ],
-      "description": "Code from Computer Graphics (fragment_shader.glsl)."
+      "description": "version 430 core"
     },
     {
       "id": "computer_graphics_github_shader_assignment3_vertex_shader_glsl",
@@ -3069,7 +3069,7 @@
         "code",
         "glsl"
       ],
-      "description": "Code from Computer Graphics (vertex_shader.glsl)."
+      "description": "version 430 core"
     },
     {
       "id": "datamining_readme_md",
@@ -3081,7 +3081,7 @@
         "markdown",
         "md"
       ],
-      "description": "Markdown from Data Mining (README.md)."
+      "description": "o# Data Mining Project - Marketing Campaign Analysis"
     },
     {
       "id": "datamining_classification_report_png",
@@ -3093,7 +3093,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Data Mining (classification_report.png)."
+      "description": "682×276px PNG visual ('Classification Report') in Data Mining / datamining."
     },
     {
       "id": "datamining_data_ipynb",
@@ -3105,7 +3105,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Data Mining (data.ipynb)."
+      "description": "The dataset used is a marketing campaign dataset containing customer demographics, purchase history, and campaign response information. It includes features such as income, age, education, marital status, spending on various product categories, and purchase ch..."
     },
     {
       "id": "datamining_feature_important_png",
@@ -3117,7 +3117,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Data Mining (feature_important.png)."
+      "description": "984×584px PNG visual ('Feature Important') in Data Mining / datamining."
     },
     {
       "id": "datamining_data_py",
@@ -3129,7 +3129,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Data Mining (data.py)."
+      "description": "Python script defining extract_content_from_ipynb, export_code_and_directory_list (data.py)."
     },
     {
       "id": "datamining_marketing_campaign_csv",
@@ -3141,7 +3141,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Data Mining (marketing_campaign.csv)."
+      "description": "CSV dataset with 2,240 rows and 1 columns (ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse)."
     },
     {
       "id": "datamining_progress_001_ipynb",
@@ -3153,7 +3153,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Data Mining (progress_001.ipynb)."
+      "description": "Jupyter notebook 'Progress 001' in Data Mining (label)."
     },
     {
       "id": "datamining_output_png",
@@ -3165,7 +3165,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Data Mining (output.png)."
+      "description": "1464×1064px PNG visual ('Output') in Data Mining / datamining."
     },
     {
       "id": "datamining_output_random_png",
@@ -3177,7 +3177,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Data Mining (output_random.png)."
+      "description": "1570×812px PNG visual ('Output Random') in Data Mining / datamining."
     },
     {
       "id": "datamining_progress_ipynb",
@@ -3189,7 +3189,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Data Mining (progress.ipynb)."
+      "description": "Jupyter notebook 'Progress' in Data Mining (datamining)."
     },
     {
       "id": "datamining_progress_001_ipynb",
@@ -3201,7 +3201,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Data Mining (progress_001.ipynb)."
+      "description": "Jupyter notebook 'Progress 001' in Data Mining (datamining)."
     },
     {
       "id": "datamining_random_forest_tree_visualization_png",
@@ -3213,7 +3213,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Data Mining (random_forest_tree_visualization.png)."
+      "description": "1570×812px PNG visual ('Random Forest Tree Visualization') in Data Mining / datamining."
     },
     {
       "id": "datamining_shap_png",
@@ -3225,7 +3225,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Data Mining (shap.png)."
+      "description": "1170×680px PNG visual ('Shap') in Data Mining / datamining."
     },
     {
       "id": "intro_to_social_network_analysis_readme_md",
@@ -3237,7 +3237,7 @@
         "markdown",
         "md"
       ],
-      "description": "Markdown from Social Network Analysis (README.md)."
+      "description": "This folder contains exercises, notebooks, datasets, and projects related to social network analysis. The materials cover network construction, centrality measures, community detection, link prediction, and graph embeddings."
     },
     {
       "id": "intro_to_social_network_analysis_data_ipynb",
@@ -3249,7 +3249,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Social Network Analysis (data.ipynb)."
+      "description": "This notebook performs comprehensive social network analysis using research papers data collected from arXiv. The main steps include:"
     },
     {
       "id": "intro_to_social_network_analysis_data_code_ipynb",
@@ -3261,7 +3261,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Social Network Analysis (data_code.ipynb)."
+      "description": "This notebook performs comprehensive social network analysis using research papers data collected from arXiv. The main steps include:"
     },
     {
       "id": "intro_to_social_network_analysis_exercise_1_daris_dzakwan_hoesien_data_ipynb",
@@ -3273,7 +3273,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Social Network Analysis (data.ipynb)."
+      "description": "This notebook performs comprehensive social network analysis using research papers data collected from arXiv. The main steps include:"
     },
     {
       "id": "intro_to_social_network_analysis_assignment2_2_ipynb",
@@ -3285,7 +3285,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Social Network Analysis (Assignment2_2.ipynb)."
+      "description": "Jupyter notebook 'Assignment2 2' in Social Network Analysis (exercise 2)."
     },
     {
       "id": "intro_to_social_network_analysis_edges_csv",
@@ -3297,7 +3297,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Social Network Analysis (edges.csv)."
+      "description": "CSV dataset with 92,752 rows and 2 columns (id_1, id_2)."
     },
     {
       "id": "intro_to_social_network_analysis_features_csv",
@@ -3309,7 +3309,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Social Network Analysis (features.csv)."
+      "description": "CSV dataset with 958,475 rows and 3 columns (node_id, feature_id, value)."
     },
     {
       "id": "intro_to_social_network_analysis_target_csv",
@@ -3321,7 +3321,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Social Network Analysis (target.csv)."
+      "description": "CSV dataset with 28,281 rows and 2 columns (id, target)."
     },
     {
       "id": "intro_to_social_network_analysis_target_label_csv",
@@ -3333,7 +3333,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Social Network Analysis (target_label.csv)."
+      "description": "CSV dataset with 10,000 rows and 2 columns (id, target)."
     },
     {
       "id": "intro_to_social_network_analysis_exercise_2_edges_csv",
@@ -3345,7 +3345,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Social Network Analysis (edges.csv)."
+      "description": "CSV dataset with 200 rows and 2 columns (source, target)."
     },
     {
       "id": "intro_to_social_network_analysis_features_wide_csv",
@@ -3357,7 +3357,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Social Network Analysis (features_wide.csv)."
+      "description": "CSV dataset with 2 rows and 199 columns (Id, feature_0, feature_10, feature_12, feature_13, feature_16, +193 more)."
     },
     {
       "id": "intro_to_social_network_analysis_girvan_newman_community_detection_on_expanded_graph_png",
@@ -3369,7 +3369,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Social Network Analysis (Girvan-Newman Community Detection on Expanded Graph.png)."
+      "description": "950×658px PNG visual ('Girvan Newman Community Detection On Expanded Graph') in Social Network Analysis / exercise 3."
     },
     {
       "id": "intro_to_social_network_analysis_girvan_newman_community_detection_png",
@@ -3381,7 +3381,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Social Network Analysis (Girvan-Newman Community Detection.png)."
+      "description": "950×658px PNG visual ('Girvan Newman Community Detection') in Social Network Analysis / exercise 3."
     },
     {
       "id": "intro_to_social_network_analysis_label_propagation_community_detection_on_expanded_graph_png",
@@ -3393,7 +3393,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Social Network Analysis (Label Propagation Community Detection on Expanded Graph.png)."
+      "description": "950×658px PNG visual ('Label Propagation Community Detection On Expanded Graph') in Social Network Analysis / exercise 3."
     },
     {
       "id": "intro_to_social_network_analysis_label_propagation_community_detection_png",
@@ -3405,7 +3405,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Social Network Analysis (Label Propagation Community Detection.png)."
+      "description": "950×658px PNG visual ('Label Propagation Community Detection') in Social Network Analysis / exercise 3."
     },
     {
       "id": "intro_to_social_network_analysis_louvain_community_detection_on_expanded_graph_png",
@@ -3417,7 +3417,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Social Network Analysis (Louvain Community Detection  on Expanded Graph.png)."
+      "description": "950×658px PNG visual ('Louvain Community Detection On Expanded Graph') in Social Network Analysis / exercise 3."
     },
     {
       "id": "intro_to_social_network_analysis_louvain_community_detection_png",
@@ -3429,7 +3429,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Social Network Analysis (Louvain Community Detection.png)."
+      "description": "950×658px PNG visual ('Louvain Community Detection') in Social Network Analysis / exercise 3."
     },
     {
       "id": "intro_to_social_network_analysis_ratio_cut_community_detection_on_expanded_graph_png",
@@ -3441,7 +3441,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Social Network Analysis (Ratio Cut Community Detection  on Expanded Graph.png)."
+      "description": "950×658px PNG visual ('Ratio Cut Community Detection On Expanded Graph') in Social Network Analysis / exercise 3."
     },
     {
       "id": "intro_to_social_network_analysis_ratio_cut_community_detection_png",
@@ -3453,7 +3453,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Social Network Analysis (Ratio Cut Community Detection.png)."
+      "description": "950×658px PNG visual ('Ratio Cut Community Detection') in Social Network Analysis / exercise 3."
     },
     {
       "id": "intro_to_social_network_analysis_final_code_live_ipynb",
@@ -3465,7 +3465,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Social Network Analysis (final_code_live.ipynb)."
+      "description": "Jupyter notebook 'Final Code Live' in Social Network Analysis (exercise 3 live)."
     },
     {
       "id": "intro_to_social_network_analysis_final_code_ipynb",
@@ -3477,7 +3477,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Social Network Analysis (final_code.ipynb)."
+      "description": "Jupyter notebook 'Final Code' in Social Network Analysis (exercise 3)."
     },
     {
       "id": "intro_to_social_network_analysis_output_png",
@@ -3489,7 +3489,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Social Network Analysis (output.png)."
+      "description": "950×658px PNG visual ('Output') in Social Network Analysis / exercise 3."
     },
     {
       "id": "intro_to_social_network_analysis_exercise_3_code_ipynb",
@@ -3501,7 +3501,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Social Network Analysis (exercise_3_code.ipynb)."
+      "description": "Jupyter notebook 'Exercise 3 Code' in Social Network Analysis (intro to social network analysis)."
     },
     {
       "id": "intro_to_social_network_analysis_data_py",
@@ -3513,7 +3513,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Social Network Analysis (data.py)."
+      "description": "Python script defining extract_content_from_ipynb, export_code_and_directory_list (data.py)."
     },
     {
       "id": "intro_to_social_network_analysis_fork_of_oulu_sna_final_project_7bc3b2_ipynb",
@@ -3525,7 +3525,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Social Network Analysis (fork-of-oulu-sna-final-project-7bc3b2.ipynb)."
+      "description": "Jupyter notebook 'Fork Of Oulu Sna Final Project 7Bc3B2' in Social Network Analysis (label)."
     },
     {
       "id": "intro_to_social_network_analysis_oulu_sna_final_project_part_1_ipynb",
@@ -3537,7 +3537,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Social Network Analysis (oulu-sna-final-project-part-1.ipynb)."
+      "description": "Jupyter notebook 'Oulu Sna Final Project Part 1' in Social Network Analysis (New Folder With Items)."
     },
     {
       "id": "intro_to_social_network_analysis_project_code_part_1_ipynb",
@@ -3549,7 +3549,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Social Network Analysis (Project_Code_Part_1.ipynb)."
+      "description": "Jupyter notebook 'Project Code Part 1' in Social Network Analysis (final project)."
     },
     {
       "id": "intro_to_social_network_analysis_nytpopular_csv",
@@ -3561,7 +3561,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Social Network Analysis (nytpopular.csv)."
+      "description": "CSV dataset with 9,100 rows and 7 columns (id, retweet_count, reply_count, like_count, url, date, +1 more)."
     },
     {
       "id": "intro_to_social_network_analysis_nytpopular_sample_csv",
@@ -3573,7 +3573,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Social Network Analysis (nytpopular_sample.csv)."
+      "description": "CSV dataset with 100 rows and 8 columns (id, retweet_count, reply_count, like_count, url, +2 more)."
     },
     {
       "id": "intro_to_social_network_analysis_oulu_sna_spark_ipynb",
@@ -3585,7 +3585,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Social Network Analysis (oulu-sna-spark.ipynb)."
+      "description": "Jupyter notebook 'Oulu Sna Spark' in Social Network Analysis (final project)."
     },
     {
       "id": "intro_to_social_network_analysis_past_project_data_ipynb",
@@ -3597,7 +3597,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Social Network Analysis (data.ipynb)."
+      "description": "This notebook performs comprehensive social network analysis using research papers data collected from arXiv. The main steps include:"
     },
     {
       "id": "intro_to_social_network_analysis_soc_sign_bitcoinalpha_csv",
@@ -3609,7 +3609,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Social Network Analysis (soc-sign-bitcoinalpha.csv)."
+      "description": "CSV dataset with 24,185 rows and 4 columns (7188, 1, 10, 1407470400)."
     },
     {
       "id": "intro_to_social_network_analysis_past_question_ipynb",
@@ -3621,7 +3621,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Social Network Analysis (past_question.ipynb)."
+      "description": "Jupyter notebook 'Past Question' in Social Network Analysis (intro to social network analysis)."
     },
     {
       "id": "intro_to_social_network_analysis_past_question_002_ipynb",
@@ -3633,7 +3633,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Social Network Analysis (past_question_002.ipynb)."
+      "description": "Jupyter notebook 'Past Question 002' in Social Network Analysis (intro to social network analysis)."
     },
     {
       "id": "intro_to_social_network_analysis_research_df_csv",
@@ -3645,7 +3645,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Social Network Analysis (research_df.csv)."
+      "description": "CSV dataset with 300 rows and 8 columns (title, date, article_id, url, main_topic, all_topics, +2 more)."
     },
     {
       "id": "intro_to_social_network_analysis_search_journal_data_code_ipynb",
@@ -3657,7 +3657,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Social Network Analysis (data_code.ipynb)."
+      "description": "This notebook performs comprehensive social network analysis using research papers data collected from arXiv. The main steps include:"
     },
     {
       "id": "intro_to_social_network_analysis_search_journal_research_df_csv",
@@ -3669,7 +3669,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Social Network Analysis (research_df.csv)."
+      "description": "CSV dataset with 200 rows and 8 columns (title, date, article_id, url, main_topic, all_topics, +2 more)."
     },
     {
       "id": "intro_to_social_network_analysis_tutorial_question_ipynb",
@@ -3681,7 +3681,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Social Network Analysis (tutorial_question.ipynb)."
+      "description": "Jupyter notebook 'Tutorial Question' in Social Network Analysis (intro to social network analysis)."
     },
     {
       "id": "intro_to_social_network_analysis_video_summarization_csv",
@@ -3693,7 +3693,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Social Network Analysis (video_summarization.csv)."
+      "description": "CSV dataset with 2,000 rows and 8 columns (title, date, article_id, url, main_topic, all_topics, +2 more)."
     },
     {
       "id": "machine_vision_depth_png",
@@ -3705,7 +3705,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Machine Vision (depth.png)."
+      "description": "1740×1305px PNG visual ('Depth') in Machine Vision / A1-Imaging Daris 2406778."
     },
     {
       "id": "machine_vision_fig1_jpg",
@@ -3717,7 +3717,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (fig1.jpg)."
+      "description": "1350×900px JPG visual ('Fig1') in Machine Vision / A1-Imaging Daris 2406778."
     },
     {
       "id": "machine_vision_image_jpg",
@@ -3729,7 +3729,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (image.jpg)."
+      "description": "1740×1305px JPG visual ('Image') in Machine Vision / A1-Imaging Daris 2406778."
     },
     {
       "id": "machine_vision_programming_assignment_a2_color_daris_2406778_fig1_jpg",
@@ -3741,7 +3741,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (fig1.jpg)."
+      "description": "5100×2400px JPG visual ('Fig1') in Machine Vision / A2-Color Daris 2406778."
     },
     {
       "id": "machine_vision_ideal_wb_jpg",
@@ -3753,7 +3753,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (ideal_wb.jpg)."
+      "description": "1124×749px JPG visual ('Ideal Wb') in Machine Vision / A2-Color Daris 2406778."
     },
     {
       "id": "machine_vision_incorrect_wb_jpg",
@@ -3765,7 +3765,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (incorrect_wb.jpg)."
+      "description": "1124×749px JPG visual ('Incorrect Wb') in Machine Vision / A2-Color Daris 2406778."
     },
     {
       "id": "machine_vision_programming_assignment_a3_segmentation_daris_2406778_fig1_jpg",
@@ -3777,7 +3777,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (fig1.jpg)."
+      "description": "3000×1000px JPG visual ('Fig1') in Machine Vision / A3-Segmentation Daris 2406778."
     },
     {
       "id": "machine_vision_puzzle_jpg",
@@ -3789,7 +3789,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (puzzle.jpg)."
+      "description": "500×400px JPG visual ('Puzzle') in Machine Vision / A3-Segmentation Daris 2406778."
     },
     {
       "id": "machine_vision_f1_01_jpg",
@@ -3801,7 +3801,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F1_01.jpg)."
+      "description": "256×256px JPG visual ('F1 01') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f1_02_jpg",
@@ -3813,7 +3813,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F1_02.jpg)."
+      "description": "256×256px JPG visual ('F1 02') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f1_03_jpg",
@@ -3825,7 +3825,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F1_03.jpg)."
+      "description": "256×256px JPG visual ('F1 03') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f1_04_jpg",
@@ -3837,7 +3837,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F1_04.jpg)."
+      "description": "256×256px JPG visual ('F1 04') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f1_05_jpg",
@@ -3849,7 +3849,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F1_05.jpg)."
+      "description": "256×256px JPG visual ('F1 05') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f1_06_jpg",
@@ -3861,7 +3861,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F1_06.jpg)."
+      "description": "256×256px JPG visual ('F1 06') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f1_07_jpg",
@@ -3873,7 +3873,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F1_07.jpg)."
+      "description": "256×256px JPG visual ('F1 07') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f1_08_jpg",
@@ -3885,7 +3885,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F1_08.jpg)."
+      "description": "256×256px JPG visual ('F1 08') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f1_09_jpg",
@@ -3897,7 +3897,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F1_09.jpg)."
+      "description": "256×256px JPG visual ('F1 09') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f1_10_jpg",
@@ -3909,7 +3909,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F1_10.jpg)."
+      "description": "256×256px JPG visual ('F1 10') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f2_01_jpg",
@@ -3921,7 +3921,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F2_01.jpg)."
+      "description": "256×256px JPG visual ('F2 01') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f2_02_jpg",
@@ -3933,7 +3933,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F2_02.jpg)."
+      "description": "256×256px JPG visual ('F2 02') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f2_03_jpg",
@@ -3945,7 +3945,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F2_03.jpg)."
+      "description": "256×256px JPG visual ('F2 03') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f2_04_jpg",
@@ -3957,7 +3957,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F2_04.jpg)."
+      "description": "256×256px JPG visual ('F2 04') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f2_05_jpg",
@@ -3969,7 +3969,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F2_05.jpg)."
+      "description": "256×256px JPG visual ('F2 05') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f2_06_jpg",
@@ -3981,7 +3981,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F2_06.jpg)."
+      "description": "256×256px JPG visual ('F2 06') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f2_07_jpg",
@@ -3993,7 +3993,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F2_07.jpg)."
+      "description": "256×256px JPG visual ('F2 07') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f2_08_jpg",
@@ -4005,7 +4005,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F2_08.jpg)."
+      "description": "256×256px JPG visual ('F2 08') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f2_09_jpg",
@@ -4017,7 +4017,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F2_09.jpg)."
+      "description": "256×256px JPG visual ('F2 09') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f2_10_jpg",
@@ -4029,7 +4029,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F2_10.jpg)."
+      "description": "256×256px JPG visual ('F2 10') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f3_01_jpg",
@@ -4041,7 +4041,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F3_01.jpg)."
+      "description": "256×256px JPG visual ('F3 01') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f3_02_jpg",
@@ -4053,7 +4053,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F3_02.jpg)."
+      "description": "256×256px JPG visual ('F3 02') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f3_03_jpg",
@@ -4065,7 +4065,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F3_03.jpg)."
+      "description": "256×256px JPG visual ('F3 03') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f3_04_jpg",
@@ -4077,7 +4077,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F3_04.jpg)."
+      "description": "256×256px JPG visual ('F3 04') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f3_05_jpg",
@@ -4089,7 +4089,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F3_05.jpg)."
+      "description": "256×256px JPG visual ('F3 05') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f3_06_jpg",
@@ -4101,7 +4101,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F3_06.jpg)."
+      "description": "256×256px JPG visual ('F3 06') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f3_07_jpg",
@@ -4113,7 +4113,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F3_07.jpg)."
+      "description": "256×256px JPG visual ('F3 07') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f3_08_jpg",
@@ -4125,7 +4125,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F3_08.jpg)."
+      "description": "256×256px JPG visual ('F3 08') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f3_09_jpg",
@@ -4137,7 +4137,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F3_09.jpg)."
+      "description": "256×256px JPG visual ('F3 09') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f3_10_jpg",
@@ -4149,7 +4149,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F3_10.jpg)."
+      "description": "256×256px JPG visual ('F3 10') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f4_01_jpg",
@@ -4161,7 +4161,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F4_01.jpg)."
+      "description": "256×256px JPG visual ('F4 01') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f4_02_jpg",
@@ -4173,7 +4173,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F4_02.jpg)."
+      "description": "256×256px JPG visual ('F4 02') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f4_03_jpg",
@@ -4185,7 +4185,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F4_03.jpg)."
+      "description": "256×256px JPG visual ('F4 03') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f4_04_jpg",
@@ -4197,7 +4197,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F4_04.jpg)."
+      "description": "256×256px JPG visual ('F4 04') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f4_05_jpg",
@@ -4209,7 +4209,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F4_05.jpg)."
+      "description": "256×256px JPG visual ('F4 05') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f4_06_jpg",
@@ -4221,7 +4221,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F4_06.jpg)."
+      "description": "256×256px JPG visual ('F4 06') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f4_07_jpg",
@@ -4233,7 +4233,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F4_07.jpg)."
+      "description": "256×256px JPG visual ('F4 07') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f4_08_jpg",
@@ -4245,7 +4245,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F4_08.jpg)."
+      "description": "256×256px JPG visual ('F4 08') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f4_09_jpg",
@@ -4257,7 +4257,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F4_09.jpg)."
+      "description": "256×256px JPG visual ('F4 09') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f4_10_jpg",
@@ -4269,7 +4269,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F4_10.jpg)."
+      "description": "256×256px JPG visual ('F4 10') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f5_01_jpg",
@@ -4281,7 +4281,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F5_01.jpg)."
+      "description": "256×256px JPG visual ('F5 01') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f5_02_jpg",
@@ -4293,7 +4293,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F5_02.jpg)."
+      "description": "256×256px JPG visual ('F5 02') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f5_03_jpg",
@@ -4305,7 +4305,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F5_03.jpg)."
+      "description": "256×256px JPG visual ('F5 03') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f5_04_jpg",
@@ -4317,7 +4317,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F5_04.jpg)."
+      "description": "256×256px JPG visual ('F5 04') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f5_05_jpg",
@@ -4329,7 +4329,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F5_05.jpg)."
+      "description": "256×256px JPG visual ('F5 05') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f5_06_jpg",
@@ -4341,7 +4341,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F5_06.jpg)."
+      "description": "256×256px JPG visual ('F5 06') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f5_07_jpg",
@@ -4353,7 +4353,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F5_07.jpg)."
+      "description": "256×256px JPG visual ('F5 07') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f5_08_jpg",
@@ -4365,7 +4365,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F5_08.jpg)."
+      "description": "256×256px JPG visual ('F5 08') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f5_09_jpg",
@@ -4377,7 +4377,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F5_09.jpg)."
+      "description": "256×256px JPG visual ('F5 09') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f5_10_jpg",
@@ -4389,7 +4389,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F5_10.jpg)."
+      "description": "256×256px JPG visual ('F5 10') in Machine Vision / test."
     },
     {
       "id": "machine_vision_f1_jpg",
@@ -4401,7 +4401,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F1.jpg)."
+      "description": "256×256px JPG visual ('F1') in Machine Vision / train."
     },
     {
       "id": "machine_vision_f2_jpg",
@@ -4413,7 +4413,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F2.jpg)."
+      "description": "256×256px JPG visual ('F2') in Machine Vision / train."
     },
     {
       "id": "machine_vision_f3_jpg",
@@ -4425,7 +4425,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F3.jpg)."
+      "description": "256×256px JPG visual ('F3') in Machine Vision / train."
     },
     {
       "id": "machine_vision_f4_jpg",
@@ -4437,7 +4437,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F4.jpg)."
+      "description": "256×256px JPG visual ('F4') in Machine Vision / train."
     },
     {
       "id": "machine_vision_f5_jpg",
@@ -4449,7 +4449,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (F5.jpg)."
+      "description": "256×256px JPG visual ('F5') in Machine Vision / train."
     },
     {
       "id": "machine_vision_coins_jpg",
@@ -4461,7 +4461,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (coins.jpg)."
+      "description": "428×380px JPG visual ('Coins') in Machine Vision / A7-Hough."
     },
     {
       "id": "machine_vision_houge_picture_png",
@@ -4473,7 +4473,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Machine Vision (houge_picture.png)."
+      "description": "1259×542px PNG visual ('Houge Picture') in Machine Vision / A7-Hough."
     },
     {
       "id": "machine_vision_left_jpg",
@@ -4485,7 +4485,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (left.jpg)."
+      "description": "1024×768px JPG visual ('Left') in Machine Vision / A8-Triangulation."
     },
     {
       "id": "machine_vision_right_jpg",
@@ -4497,7 +4497,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Machine Vision (right.jpg)."
+      "description": "1024×768px JPG visual ('Right') in Machine Vision / A8-Triangulation."
     },
     {
       "id": "machine_vision_readme_md",
@@ -4509,7 +4509,7 @@
         "markdown",
         "md"
       ],
-      "description": "Markdown from Machine Vision (README.md)."
+      "description": "This folder contains exercises and analysis related to fundamental concepts in machine vision and image processing. The main focus is on understanding convolution operations, spatial moments, and related matrix computations through practical coding exercises."
     },
     {
       "id": "machine_vision_machine_vision_ipynb",
@@ -4521,7 +4521,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Machine Vision (machine_vision.ipynb)."
+      "description": "Jupyter notebook 'Machine Vision' in Machine Vision (machine vision)."
     },
     {
       "id": "machine_vision_questions_csv",
@@ -4533,7 +4533,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Machine Vision (questions.csv)."
+      "description": "CSV dataset with 42 rows and 4 columns (Question, Correct Answer, Incorrect Options, Chapter)."
     },
     {
       "id": "machine_vision_code_ipynb",
@@ -4545,7 +4545,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Machine Vision (code.ipynb)."
+      "description": "Jupyter notebook 'Code' in Machine Vision (supplementary)."
     },
     {
       "id": "mobile_viewa_kt",
@@ -4557,7 +4557,7 @@
         "code",
         "kt"
       ],
-      "description": "Code from Mobile Computing (ViewA.kt)."
+      "description": "KT source file in mobile (ViewA.kt)."
     },
     {
       "id": "mobile_viewb_kt",
@@ -4569,7 +4569,7 @@
         "code",
         "kt"
       ],
-      "description": "Code from Mobile Computing (ViewB.kt)."
+      "description": "KT source file in mobile (ViewB.kt)."
     },
     {
       "id": "mobile_viewc_kt",
@@ -4581,7 +4581,7 @@
         "code",
         "kt"
       ],
-      "description": "Code from Mobile Computing (ViewC.kt)."
+      "description": "KT source file in mobile (ViewC.kt)."
     },
     {
       "id": "multimodal_readme_md",
@@ -4593,7 +4593,7 @@
         "markdown",
         "md"
       ],
-      "description": "Markdown from Multimodal Systems (README.md)."
+      "description": "This directory contains materials and exercises for the Multi-Modal Data Fusion course."
     },
     {
       "id": "multimodal_iris_csv",
@@ -4605,7 +4605,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Multimodal Systems (iris.csv)."
+      "description": "CSV dataset with 150 rows and 5 columns (sepal_length, sepal_width, petal_length, petal_width, species)."
     },
     {
       "id": "multimodal_weight_height_csv",
@@ -4617,7 +4617,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Multimodal Systems (weight-height.csv)."
+      "description": "CSV dataset with 10,000 rows and 3 columns (Gender, Height, Weight)."
     },
     {
       "id": "multimodal_exercise0_ipynb",
@@ -4629,7 +4629,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Multimodal Systems (exercise0.ipynb)."
+      "description": "Jupyter notebook 'Exercise0' in Multimodal Systems (exercise 0)."
     },
     {
       "id": "multimodal_bananas_csv",
@@ -4641,7 +4641,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Multimodal Systems (bananas.csv)."
+      "description": "CSV dataset with 200 rows and 2 columns (x, y)."
     },
     {
       "id": "multimodal_exercise_1_data_iris_csv",
@@ -4653,7 +4653,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Multimodal Systems (iris.csv)."
+      "description": "CSV dataset with 150 rows and 5 columns (sepal_length, sepal_width, petal_length, petal_width, species)."
     },
     {
       "id": "multimodal_exercise_1_data_weight_height_csv",
@@ -4665,7 +4665,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Multimodal Systems (weight-height.csv)."
+      "description": "CSV dataset with 10,000 rows and 3 columns (Gender, Height, Weight)."
     },
     {
       "id": "multimodal_exercise1_ipynb",
@@ -4677,7 +4677,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Multimodal Systems (exercise1.ipynb)."
+      "description": "This exercise introduces fundamental Python tools and concepts essential for multi-modal data fusion."
     },
     {
       "id": "multimodal_norm_shaded_png",
@@ -4689,7 +4689,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (norm_shaded.png)."
+      "description": "381×252px PNG visual ('Norm Shaded') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_lda_data_csv",
@@ -4701,7 +4701,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Multimodal Systems (lda_data.csv)."
+      "description": "CSV dataset with 16 rows and 3 columns (0.43465, 0.2009, 0)."
     },
     {
       "id": "multimodal_pca_data_csv",
@@ -4713,7 +4713,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Multimodal Systems (pca_data.csv)."
+      "description": "CSV dataset with 19 rows and 2 columns (0.814723686393179, 1.08541859411805)."
     },
     {
       "id": "multimodal_exercise2_ipynb",
@@ -4725,7 +4725,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Multimodal Systems (exercise2.ipynb)."
+      "description": "This exercise focuses on common representation techniques in multi-modal data fusion, including dimensionality reduction and ensemble learning methods."
     },
     {
       "id": "multimodal_heart_disease_csv",
@@ -4737,7 +4737,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Multimodal Systems (heart-disease.csv)."
+      "description": "CSV dataset with 303 rows and 14 columns (age, sex, cp, trestbps, chol, fbs, +8 more)."
     },
     {
       "id": "multimodal_exercise3_ipynb",
@@ -4749,7 +4749,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Multimodal Systems (exercise3.ipynb)."
+      "description": "This exercise explores different types of data alignment in multimodal data fusion, including spatial, temporal, and semantic alignment, as well as radiometric normalization."
     },
     {
       "id": "multimodal_t1_weighted_mri_jpg",
@@ -4761,7 +4761,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Multimodal Systems (T1-weighted-MRI.jpg)."
+      "description": "359×449px JPG visual ('T1 Weighted Mri') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_t2_weighted_mri_jpg",
@@ -4773,7 +4773,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Multimodal Systems (T2-weighted-MRI.jpg)."
+      "description": "359×449px JPG visual ('T2 Weighted Mri') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_bear1_jpg",
@@ -4785,7 +4785,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Multimodal Systems (bear1.jpg)."
+      "description": "321×481px JPG visual ('Bear1') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_bear2_jpg",
@@ -4797,7 +4797,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Multimodal Systems (bear2.jpg)."
+      "description": "481×321px JPG visual ('Bear2') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_landscape_jpg",
@@ -4809,7 +4809,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Multimodal Systems (landscape.jpg)."
+      "description": "640×427px JPG visual ('Landscape') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_task1_1_png",
@@ -4821,7 +4821,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (task1.1.png)."
+      "description": "610×255px PNG visual ('Task1.1') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_task1_2_png",
@@ -4833,7 +4833,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (task1.2.png)."
+      "description": "729×335px PNG visual ('Task1.2') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_task1_3_png",
@@ -4845,7 +4845,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (task1.3.png)."
+      "description": "719×243px PNG visual ('Task1.3') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_task1_5_png",
@@ -4857,7 +4857,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (task1.5.png)."
+      "description": "385×255px PNG visual ('Task1.5') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_task2_1_png",
@@ -4869,7 +4869,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (task2.1.png)."
+      "description": "881×306px PNG visual ('Task2.1') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_task2_2_png",
@@ -4881,7 +4881,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (task2.2.png)."
+      "description": "906×299px PNG visual ('Task2.2') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_task3_1_png",
@@ -4893,7 +4893,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (task3.1.png)."
+      "description": "722×316px PNG visual ('Task3.1') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_task3_2_png",
@@ -4905,7 +4905,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (task3.2.png)."
+      "description": "1352×655px PNG visual ('Task3.2') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_task3_3_png",
@@ -4917,7 +4917,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (task3.3.png)."
+      "description": "1329×455px PNG visual ('Task3.3') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_simpledtw_py",
@@ -4929,7 +4929,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Multimodal Systems (simpledtw.py)."
+      "description": "Python script defining dtw (simpledtw.py)."
     },
     {
       "id": "multimodal_gmm_data_csv",
@@ -4941,7 +4941,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Multimodal Systems (gmm_data.csv)."
+      "description": "CSV dataset with 198 rows and 2 columns (1.645761324463325650e+02, 7.882266578418530401e+01)."
     },
     {
       "id": "multimodal_exercise4_ipynb",
@@ -4953,7 +4953,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Multimodal Systems (exercise4.ipynb)."
+      "description": "This exercise focuses on the Bayesian framework and parameter estimation techniques essential for data fusion systems."
     },
     {
       "id": "multimodal_fig1_png",
@@ -4965,7 +4965,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (Fig1.png)."
+      "description": "601×257px PNG visual ('Fig1') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_fig2_png",
@@ -4977,7 +4977,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (Fig2.png)."
+      "description": "393×264px PNG visual ('Fig2') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_fig3_png",
@@ -4989,7 +4989,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (Fig3.png)."
+      "description": "596×202px PNG visual ('Fig3') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_fig4_png",
@@ -5001,7 +5001,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (Fig4.png)."
+      "description": "890×258px PNG visual ('Fig4') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_fig5_png",
@@ -5013,7 +5013,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (Fig5.png)."
+      "description": "388×266px PNG visual ('Fig5') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_fig6_png",
@@ -5025,7 +5025,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (Fig6.png)."
+      "description": "378×252px PNG visual ('Fig6') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_fig7_png",
@@ -5037,7 +5037,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (Fig7.png)."
+      "description": "378×255px PNG visual ('Fig7') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_fig8_png",
@@ -5049,7 +5049,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (Fig8.png)."
+      "description": "380×252px PNG visual ('Fig8') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_noisy_ecg_csv",
@@ -5061,7 +5061,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Multimodal Systems (noisy_ecg.csv)."
+      "description": "CSV dataset with 0 rows and 2000 columns (937.87, 961.54, 939.93, 926.15, 973.29, 965, +1994 more)."
     },
     {
       "id": "multimodal_robot_gps_wifi_localization_csv",
@@ -5073,7 +5073,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Multimodal Systems (robot_gps_wifi_localization.csv)."
+      "description": "CSV dataset with 380 rows and 7 columns (time, gt_x, gt_y, gps_x, gps_y, wifi_x, +1 more)."
     },
     {
       "id": "multimodal_exercise5_ipynb",
@@ -5085,7 +5085,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Multimodal Systems (exercise5.ipynb)."
+      "description": "This exercise focuses on sequential modeling of multimodal data using recursive Bayesian filtering, especially Kalman filters."
     },
     {
       "id": "multimodal_problem1_1_png",
@@ -5097,7 +5097,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (problem1.1.png)."
+      "description": "916×285px PNG visual ('Problem1.1') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_problem2_1_png",
@@ -5109,7 +5109,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (problem2_1.png)."
+      "description": "1536×761px PNG visual ('Problem2 1') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_problem2_2_png",
@@ -5121,7 +5121,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (problem2_2.png)."
+      "description": "1014×642px PNG visual ('Problem2 2') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_problem2_3_jpg",
@@ -5133,7 +5133,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Multimodal Systems (problem2_3.jpg)."
+      "description": "1116×741px JPG visual ('Problem2 3') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_problem2_4_jpg",
@@ -5145,7 +5145,7 @@
         "image",
         "jpg"
       ],
-      "description": "Image from Multimodal Systems (problem2_4.jpg)."
+      "description": "1101×741px JPG visual ('Problem2 4') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_zoo2_csv",
@@ -5157,7 +5157,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Multimodal Systems (zoo2.csv)."
+      "description": "CSV dataset with 43 rows and 18 columns (animal_name, hair, feathers, eggs, milk, airborne, +12 more)."
     },
     {
       "id": "multimodal_zoo3_csv",
@@ -5169,7 +5169,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Multimodal Systems (zoo3.csv)."
+      "description": "CSV dataset with 70 rows and 18 columns (animal_name, hair, feathers, eggs, milk, airborne, +12 more)."
     },
     {
       "id": "multimodal_exercise6_ipynb",
@@ -5181,7 +5181,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Multimodal Systems (exercise6.ipynb)."
+      "description": "This exercise focuses on Bayesian decision theory in pattern classification, naive Bayes classification, and ensemble learning methods."
     },
     {
       "id": "multimodal_test_csv",
@@ -5193,7 +5193,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Multimodal Systems (test.csv)."
+      "description": "CSV dataset with 214 rows and 18 columns (hair, feathers, eggs, milk, airborne, +12 more)."
     },
     {
       "id": "multimodal_project_work_mex_classification_final_ipynb",
@@ -5205,7 +5205,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Multimodal Systems (project-work-MEx-classification-final.ipynb)."
+      "description": "Jupyter notebook 'Project Work Mex Classification Final' in Multimodal Systems (multimodal)."
     },
     {
       "id": "multimodal_course_logo_png",
@@ -5217,7 +5217,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (course_logo.png)."
+      "description": "2138×1084px PNG visual ('Course Logo') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_fetch_exercise_png",
@@ -5229,7 +5229,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (fetch_exercise.png)."
+      "description": "1812×171px PNG visual ('Fetch Exercise') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_fetch_feedback_png",
@@ -5241,7 +5241,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (fetch_feedback.png)."
+      "description": "1840×100px PNG visual ('Fetch Feedback') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_open_exercise_png",
@@ -5253,7 +5253,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (open_exercise.png)."
+      "description": "1150×106px PNG visual ('Open Exercise') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_shutdown_notebook_png",
@@ -5265,7 +5265,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (shutdown_notebook.png)."
+      "description": "284×237px PNG visual ('Shutdown Notebook') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_submit_exercise_png",
@@ -5277,7 +5277,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Multimodal Systems (submit_exercise.png)."
+      "description": "1765×69px PNG visual ('Submit Exercise') in Multimodal Systems / images."
     },
     {
       "id": "multimodal_welcome_ipynb",
@@ -5289,7 +5289,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Multimodal Systems (welcome.ipynb)."
+      "description": "Jupyter notebook 'Welcome' in Multimodal Systems (welcome notebook)."
     },
     {
       "id": "optimal_control_reinforcement_learning_ocrl_ipynb",
@@ -5301,7 +5301,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Optimal Control & RL (ocrl.ipynb)."
+      "description": "Jupyter notebook 'Ocrl' in Optimal Control & RL (optimal control reinforcement learning)."
     },
     {
       "id": "statistical_signal_processing_matlab_documentation_2_md",
@@ -5313,7 +5313,7 @@
         "markdown",
         "md"
       ],
-      "description": "Markdown from Statistical Signal Processing (MATLAB_Documentation_2.md)."
+      "description": "This document summarizes the MATLAB scripts found in the folder `Statistical_Signal Processing_1_MATLAB_Daris_2`."
     },
     {
       "id": "statistical_signal_processing_matlab_documentation_3_md",
@@ -5325,7 +5325,7 @@
         "markdown",
         "md"
       ],
-      "description": "Markdown from Statistical Signal Processing (MATLAB_Documentation_3.md)."
+      "description": "This document summarizes the MATLAB script found in the folder `Statistical_Signal Processing_1_MATLAB_Daris_3`."
     },
     {
       "id": "statistical_signal_processing_matlab_documentation_4_md",
@@ -5337,7 +5337,7 @@
         "markdown",
         "md"
       ],
-      "description": "Markdown from Statistical Signal Processing (MATLAB_Documentation_4.md)."
+      "description": "This document summarizes the MATLAB scripts found in the folder `Statistical_Signal Processing_1_MATLAB_Daris_4`."
     },
     {
       "id": "statistical_signal_processing_joint_pdf_ipynb",
@@ -5349,7 +5349,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Statistical Signal Processing (joint_pdf.ipynb)."
+      "description": "This notebook defines and visualizes a joint probability density function (PDF) for two random variables \\( Y_1 \\) and \\( Y_2 \\). The joint PDF is defined as:"
     },
     {
       "id": "statistical_signal_processing_projection_matrix_ipynb",
@@ -5361,7 +5361,7 @@
         "notebook",
         "ipynb"
       ],
-      "description": "Notebook from Statistical Signal Processing (projection_matrix.ipynb)."
+      "description": "This notebook demonstrates the computation of the best approximation (projection) of a vector \\( \\mathbf{v} \\) onto the span of two vectors \\( \\mathbf{u}_1 \\) and \\( \\mathbf{u}_2 \\) using symbolic mathematics with the `sympy` library."
     },
     {
       "id": "statistical_signal_processing_python_documentation_md",
@@ -5373,7 +5373,7 @@
         "markdown",
         "md"
       ],
-      "description": "Markdown from Statistical Signal Processing (Python_Documentation.md)."
+      "description": "This document provides detailed explanations and summaries of the Python notebooks found in the `statistical_signal_processing/Python` directory."
     },
     {
       "id": "statistical_signal_processing_readme_md",
@@ -5385,7 +5385,7 @@
         "markdown",
         "md"
       ],
-      "description": "Markdown from Statistical Signal Processing (README.md)."
+      "description": "This directory contains materials related to statistical signal processing, including Python notebooks and MATLAB scripts."
     },
     {
       "id": "statistical_signal_processing_02_histogram_uniform_distribution_png",
@@ -5397,7 +5397,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Statistical Signal Processing (02_histogram_uniform_distribution.png)."
+      "description": "557×449px PNG visual ('02 Histogram Uniform Distribution') in Statistical Signal Processing / Statistical Signal Processing 1 MATLAB Daris 2."
     },
     {
       "id": "statistical_signal_processing_03_gaussian_distribution_results_png",
@@ -5409,7 +5409,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Statistical Signal Processing (03_gaussian_distribution_results.png)."
+      "description": "423×316px PNG visual ('03 Gaussian Distribution Results') in Statistical Signal Processing / Statistical Signal Processing 1 MATLAB Daris 2."
     },
     {
       "id": "statistical_signal_processing_gaussian_distribution_m",
@@ -5421,7 +5421,7 @@
         "code",
         "m"
       ],
-      "description": "Code from Statistical Signal Processing (gaussian_distribution.m)."
+      "description": "Set random seed for reproducibility"
     },
     {
       "id": "statistical_signal_processing_gaussian_white_m",
@@ -5433,7 +5433,7 @@
         "code",
         "m"
       ],
-      "description": "Code from Statistical Signal Processing (gaussian_white.m)."
+      "description": "1. Create a 2x2 covariance matrix Σ"
     },
     {
       "id": "statistical_signal_processing_probability_density_function_m",
@@ -5445,7 +5445,7 @@
         "code",
         "m"
       ],
-      "description": "Code from Statistical Signal Processing (probability_density_function.m)."
+      "description": "Set random seed for reproducibility"
     },
     {
       "id": "statistical_signal_processing_svd_frobenius_m",
@@ -5457,7 +5457,7 @@
         "code",
         "m"
       ],
-      "description": "Code from Statistical Signal Processing (svd_frobenius.m)."
+      "description": "Set random seed for reproducibility"
     },
     {
       "id": "statistical_signal_processing_crlb_n_log_scale_png",
@@ -5469,7 +5469,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Statistical Signal Processing (crlb_n_log_scale.png)."
+      "description": "629×535px PNG visual ('Crlb N Log Scale') in Statistical Signal Processing / Statistical Signal Processing 1 MATLAB Daris 3."
     },
     {
       "id": "statistical_signal_processing_histogram_of_estimated_theta_and_theoritical_pdf_png",
@@ -5481,7 +5481,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Statistical Signal Processing (histogram_of_estimated_theta_and_theoritical_pdf.png)."
+      "description": "625×528px PNG visual ('Histogram Of Estimated Theta And Theoritical Pdf') in Statistical Signal Processing / Statistical Signal Processing 1 MATLAB Daris 3."
     },
     {
       "id": "statistical_signal_processing_mvue_zero_mean_white_gaussian_noise_variance_m",
@@ -5493,7 +5493,7 @@
         "code",
         "m"
       ],
-      "description": "Code from Statistical Signal Processing (mvue_zero_mean_white_gaussian_noise_variance.m)."
+      "description": "Parameters"
     },
     {
       "id": "statistical_signal_processing_estimator_m",
@@ -5505,7 +5505,7 @@
         "code",
         "m"
       ],
-      "description": "Code from Statistical Signal Processing (estimator.m)."
+      "description": "Parameters"
     },
     {
       "id": "statistical_signal_processing_monte_carlo_simulation_m",
@@ -5517,7 +5517,7 @@
         "code",
         "m"
       ],
-      "description": "Code from Statistical Signal Processing (monte_carlo_simulation.m)."
+      "description": "Parameters"
     },
     {
       "id": "statistical_signal_processing_figure_1_png",
@@ -5529,7 +5529,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Statistical Signal Processing (Figure_1.png)."
+      "description": "507×393px PNG visual ('Figure 1') in Statistical Signal Processing / Statistical Signal Processing 1 MATLAB Daris 5."
     },
     {
       "id": "statistical_signal_processing_figure_2_png",
@@ -5541,7 +5541,7 @@
         "image",
         "png"
       ],
-      "description": "Image from Statistical Signal Processing (Figure_2.png)."
+      "description": "527×420px PNG visual ('Figure 2') in Statistical Signal Processing / Statistical Signal Processing 1 MATLAB Daris 5."
     },
     {
       "id": "statistical_signal_processing_lse_with_pll_estimator_m",
@@ -5553,7 +5553,7 @@
         "code",
         "m"
       ],
-      "description": "Code from Statistical Signal Processing (LSE_with_PLL_estimator.m)."
+      "description": "Parameters"
     },
     {
       "id": "statistical_signal_processing_mle_monte_carlo_for_cosine_signal_with_additive_noise_m",
@@ -5565,7 +5565,7 @@
         "code",
         "m"
       ],
-      "description": "Code from Statistical Signal Processing (MLE_Monte_Carlo_for_cosine_signal_with_additive_noise.m)."
+      "description": "Parameter initialization"
     },
     {
       "id": "towards_data_mining_2025_ex5_code_r",
@@ -5577,7 +5577,7 @@
         "code",
         "r"
       ],
-      "description": "Code from Towards Data Mining 2025 (ex5_code.r)."
+      "description": "MISSING DATA"
     },
     {
       "id": "towards_data_mining_2025_iris_csv",
@@ -5589,7 +5589,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (iris.csv)."
+      "description": "CSV dataset with 30 rows and 1 columns (Petal.Length;\"Petal.Width\";\"Species\")."
     },
     {
       "id": "towards_data_mining_2025_iris_complete_csv",
@@ -5601,7 +5601,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (iris_complete.csv)."
+      "description": "CSV dataset with 30 rows and 1 columns (Petal.Length;\"Petal.Width\";\"Species\")."
     },
     {
       "id": "towards_data_mining_2025_ex6_code_r",
@@ -5613,7 +5613,7 @@
         "code",
         "r"
       ],
-      "description": "Code from Towards Data Mining 2025 (ex6_code.R)."
+      "description": "NOISY DATA"
     },
     {
       "id": "towards_data_mining_2025_exercise_6_material_20250925_iris_complete_csv",
@@ -5625,7 +5625,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (iris_complete.csv)."
+      "description": "CSV dataset with 30 rows and 1 columns (Petal.Length;\"Petal.Width\";\"Species\")."
     },
     {
       "id": "towards_data_mining_2025_iris_noisy_csv",
@@ -5637,7 +5637,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (iris_noisy.csv)."
+      "description": "CSV dataset with 30 rows and 1 columns (Petal.Length;\"Petal.Width\";\"Species\")."
     },
     {
       "id": "towards_data_mining_2025_saturated_csv",
@@ -5649,7 +5649,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (saturated.csv)."
+      "description": "CSV dataset with 401 rows and 1 columns (Acc;\"Time\")."
     },
     {
       "id": "towards_data_mining_2025_data_nn_e7_csv",
@@ -5661,7 +5661,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (data_NN_E7.csv)."
+      "description": "CSV dataset with 7,196 rows and 10 columns (Var1, Var2, Var3, Var4, Var5, Var6, +4 more)."
     },
     {
       "id": "towards_data_mining_2025_data_pca_e7_csv",
@@ -5673,7 +5673,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (data_PCA_E7.csv)."
+      "description": "CSV dataset with 954 rows and 4 columns (Var1, Var2, Var3, Var4)."
     },
     {
       "id": "towards_data_mining_2025_script_pcann_e7_r",
@@ -5685,7 +5685,7 @@
         "code",
         "r"
       ],
-      "description": "Code from Towards Data Mining 2025 (script_PCANN_E7.R)."
+      "description": "R source file in Exercise 7 materials-20250925 (script_PCANN_E7.R)."
     },
     {
       "id": "towards_data_mining_2025_script_pca_e7_r",
@@ -5697,7 +5697,7 @@
         "code",
         "r"
       ],
-      "description": "Code from Towards Data Mining 2025 (script_PCA_E7.R)."
+      "description": "R source file in Exercise 7 materials-20250925 (script_PCA_E7.R)."
     },
     {
       "id": "towards_data_mining_2025_script_convert_r",
@@ -5709,7 +5709,7 @@
         "code",
         "r"
       ],
-      "description": "Code from Towards Data Mining 2025 (script_convert.R)."
+      "description": "For PCA dataset"
     },
     {
       "id": "towards_data_mining_2025_target_nn_e7_csv",
@@ -5721,7 +5721,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (target_NN_E7.csv)."
+      "description": "CSV dataset with 7,196 rows and 1 columns (x)."
     },
     {
       "id": "towards_data_mining_2025_exercise8_matlab_script_m",
@@ -5733,7 +5733,7 @@
         "code",
         "m"
       ],
-      "description": "Code from Towards Data Mining 2025 (Exercise8_matlab_script.m)."
+      "description": "Human Activity Classification based on Smartphone Sensor Signals These examples are modified from Matlab Webinar: Signal Processing and Machine Learning Techniques for Sensor Data Analytics Gabriele Bunkheila, MathWorks https://se.mathworks..."
     },
     {
       "id": "towards_data_mining_2025_addactivitylegend_m",
@@ -5745,7 +5745,7 @@
         "code",
         "m"
       ],
-      "description": "Code from Towards Data Mining 2025 (addActivityLegend.m)."
+      "description": "M source file in Exercise8_files (addActivityLegend.m)."
     },
     {
       "id": "towards_data_mining_2025_code_py",
@@ -5757,7 +5757,7 @@
         "code",
         "py"
       ],
-      "description": "Code from Towards Data Mining 2025 (code.py)."
+      "description": "Python script defining mat_to_csv (code.py)."
     },
     {
       "id": "towards_data_mining_2025_featurestable_m",
@@ -5769,7 +5769,7 @@
         "code",
         "m"
       ],
-      "description": "Code from Towards Data Mining 2025 (featuresTable.m)."
+      "description": "M source file in Exercise8_files (featuresTable.m)."
     },
     {
       "id": "towards_data_mining_2025_getactivitynames_m",
@@ -5781,7 +5781,7 @@
         "code",
         "m"
       ],
-      "description": "Code from Towards Data Mining 2025 (getActivityNames.m)."
+      "description": "M source file in Exercise8_files (getActivityNames.m)."
     },
     {
       "id": "towards_data_mining_2025_bufferfeatures_actid_csv",
@@ -5793,7 +5793,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (BufferFeatures_actid.csv)."
+      "description": "CSV dataset with 10,299 rows and 1 columns (0)."
     },
     {
       "id": "towards_data_mining_2025_bufferfeatures_feat_csv",
@@ -5805,7 +5805,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (BufferFeatures_feat.csv)."
+      "description": "CSV dataset with 10,299 rows and 66 columns (0, 1, 2, 3, 4, 5, +60 more)."
     },
     {
       "id": "towards_data_mining_2025_bufferfeatures_featlabels_csv",
@@ -5817,7 +5817,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (BufferFeatures_featlabels.csv)."
+      "description": "CSV dataset with 66 rows and 1 columns (0)."
     },
     {
       "id": "towards_data_mining_2025_bufferfeatures_fmean_csv",
@@ -5829,7 +5829,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (BufferFeatures_fmean.csv)."
+      "description": "CSV dataset with 1 rows and 66 columns (0, 1, 2, 3, 4, 5, +60 more)."
     },
     {
       "id": "towards_data_mining_2025_bufferfeatures_fstd_csv",
@@ -5841,7 +5841,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (BufferFeatures_fstd.csv)."
+      "description": "CSV dataset with 1 rows and 66 columns (0, 1, 2, 3, 4, 5, +60 more)."
     },
     {
       "id": "towards_data_mining_2025_bufferfeatures_subid_csv",
@@ -5853,7 +5853,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (BufferFeatures_subid.csv)."
+      "description": "CSV dataset with 10,299 rows and 1 columns (0)."
     },
     {
       "id": "towards_data_mining_2025_participant_1_data_v2_acc_csv",
@@ -5865,7 +5865,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (participant_1_data_v2_acc.csv)."
+      "description": "CSV dataset with 22,272 rows and 1 columns (0)."
     },
     {
       "id": "towards_data_mining_2025_participant_1_data_v2_actid_csv",
@@ -5877,7 +5877,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (participant_1_data_v2_actid.csv)."
+      "description": "CSV dataset with 22,272 rows and 1 columns (0)."
     },
     {
       "id": "towards_data_mining_2025_participant_1_data_v2_actlabels_csv",
@@ -5889,7 +5889,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (participant_1_data_v2_actlabels.csv)."
+      "description": "CSV dataset with 1 rows and 6 columns (0, 1, 2, 3, 4, 5)."
     },
     {
       "id": "towards_data_mining_2025_participant_1_data_v2_fs_csv",
@@ -5901,7 +5901,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (participant_1_data_v2_fs.csv)."
+      "description": "CSV dataset with 1 rows and 1 columns (0)."
     },
     {
       "id": "towards_data_mining_2025_participant_1_data_v2_t_csv",
@@ -5913,7 +5913,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (participant_1_data_v2_t.csv)."
+      "description": "CSV dataset with 22,272 rows and 1 columns (0)."
     },
     {
       "id": "towards_data_mining_2025_participant_1_feature_data_actid_p1_csv",
@@ -5925,7 +5925,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (participant_1_feature_data_actid_p1.csv)."
+      "description": "CSV dataset with 176 rows and 1 columns (0)."
     },
     {
       "id": "towards_data_mining_2025_participant_1_feature_data_actid_p1_test_csv",
@@ -5937,7 +5937,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (participant_1_feature_data_actid_p1_test.csv)."
+      "description": "CSV dataset with 171 rows and 1 columns (0)."
     },
     {
       "id": "towards_data_mining_2025_participant_1_feature_data_features_p1_csv",
@@ -5949,7 +5949,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (participant_1_feature_data_features_p1.csv)."
+      "description": "CSV dataset with 176 rows and 66 columns (0, 1, 2, 3, 4, 5, +60 more)."
     },
     {
       "id": "towards_data_mining_2025_participant_1_feature_data_features_p1_test_csv",
@@ -5961,7 +5961,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (participant_1_feature_data_features_p1_test.csv)."
+      "description": "CSV dataset with 171 rows and 66 columns (0, 1, 2, 3, 4, 5, +60 more)."
     },
     {
       "id": "towards_data_mining_2025_participant_1_raw_data_acc_csv",
@@ -5973,7 +5973,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (participant_1_raw_data_acc.csv)."
+      "description": "CSV dataset with 11,328 rows and 1 columns (0)."
     },
     {
       "id": "towards_data_mining_2025_participant_1_raw_data_actid_csv",
@@ -5985,7 +5985,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (participant_1_raw_data_actid.csv)."
+      "description": "CSV dataset with 11,328 rows and 1 columns (0)."
     },
     {
       "id": "towards_data_mining_2025_participant_1_raw_data_actlabels_csv",
@@ -5997,7 +5997,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (participant_1_raw_data_actlabels.csv)."
+      "description": "CSV dataset with 1 rows and 6 columns (0, 1, 2, 3, 4, 5)."
     },
     {
       "id": "towards_data_mining_2025_participant_1_raw_data_fs_csv",
@@ -6009,7 +6009,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (participant_1_raw_data_fs.csv)."
+      "description": "CSV dataset with 1 rows and 1 columns (0)."
     },
     {
       "id": "towards_data_mining_2025_participant_1_raw_data_t_csv",
@@ -6021,7 +6021,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (participant_1_raw_data_t.csv)."
+      "description": "CSV dataset with 11,328 rows and 1 columns (0)."
     },
     {
       "id": "towards_data_mining_2025_plotaccelerationcolouredbyactivity_m",
@@ -6033,7 +6033,7 @@
         "code",
         "m"
       ],
-      "description": "Code from Towards Data Mining 2025 (plotAccelerationColouredByActivity.m)."
+      "description": "M source file in Exercise8_files (plotAccelerationColouredByActivity.m)."
     },
     {
       "id": "towards_data_mining_2025_weather3_csv",
@@ -6045,7 +6045,7 @@
         "dataset",
         "csv"
       ],
-      "description": "Dataset from Towards Data Mining 2025 (weather3.csv)."
+      "description": "CSV dataset with 10,000 rows and 1 columns (time (s);cloudiness)."
     },
     {
       "id": "towards_data_mining_2025_readme_md",
@@ -6057,7 +6057,7 @@
         "markdown",
         "md"
       ],
-      "description": "Markdown from Towards Data Mining 2025 (README.md)."
+      "description": "This MATLAB function, `cirrdnPJ`, generates random coordinates (x, y) within a circle."
     },
     {
       "id": "towards_data_mining_2025_samplingwithreplacement_m",
@@ -6069,7 +6069,7 @@
         "code",
         "m"
       ],
-      "description": "Code from Towards Data Mining 2025 (SamplingWithReplacement.m)."
+      "description": "M source file in Task 2 (SamplingWithReplacement.m)."
     },
     {
       "id": "towards_data_mining_2025_samplingwithreplacementbalanced_m",
@@ -6081,7 +6081,7 @@
         "code",
         "m"
       ],
-      "description": "Code from Towards Data Mining 2025 (SamplingWithReplacementBalanced.m)."
+      "description": "M source file in Task 2 (SamplingWithReplacementBalanced.m)."
     },
     {
       "id": "towards_data_mining_2025_samplingwithreplacementbalancednoise_m",
@@ -6093,7 +6093,7 @@
         "code",
         "m"
       ],
-      "description": "Code from Towards Data Mining 2025 (SamplingWithReplacementBalancedNoise.m)."
+      "description": "M source file in Task 2 (SamplingWithReplacementBalancedNoise.m)."
     },
     {
       "id": "towards_data_mining_2025_samplingwithoutreplacement_m",
@@ -6105,7 +6105,7 @@
         "code",
         "m"
       ],
-      "description": "Code from Towards Data Mining 2025 (SamplingWithoutReplacement.m)."
+      "description": "M source file in Task 2 (SamplingWithoutReplacement.m)."
     },
     {
       "id": "towards_data_mining_2025_cirrdnpj_m",
@@ -6117,7 +6117,7 @@
         "code",
         "m"
       ],
-      "description": "Code from Towards Data Mining 2025 (cirrdnPJ.m)."
+      "description": "M source file in Task 2 (cirrdnPJ.m)."
     },
     {
       "id": "towards_data_mining_2025_wgn2_m",
@@ -6129,7 +6129,7 @@
         "code",
         "m"
       ],
-      "description": "Code from Towards Data Mining 2025 (wgn2.m)."
+      "description": "M source file in Task 2 (wgn2.m)."
     }
   ]
 }
